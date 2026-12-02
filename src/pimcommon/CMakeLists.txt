@@ -322,7 +322,11 @@ install(
     FILE KPim6PimCommonTargets.cmake
     NAMESPACE KPim6::
 )
-ecm_generate_qdoc(KPim6PimCommon pimcommon.qdocconf)
+ecm_generate_qdoc(KPim6PimCommon pimcommon.qdocconf
+    HEADERS
+        ${PIMCOMMON_FILES}
+        pimcommon_qdocmoduleheader.h
+)
 
 ecm_add_installed_library_check(KPim6PimCommon
     PACKAGE_NAME "KPim6PimCommon"
