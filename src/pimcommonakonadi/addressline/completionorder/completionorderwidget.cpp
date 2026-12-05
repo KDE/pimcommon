@@ -11,6 +11,7 @@
 #include <KDescendantsProxyModel>
 #include <KLDAPCore/LdapClient>
 #include <KLDAPCore/LdapClientSearch>
+#include <kconfig_version.h>
 
 #include <KContacts/Addressee>
 #include <KContacts/ContactGroup>
@@ -69,7 +70,11 @@ public:
         KConfig *config = KLDAPCore::LdapClientSearchConfig::config();
         KConfigGroup group(config, QStringLiteral("LDAP"));
         group.writeEntry(QStringLiteral("SelectedCompletionWeight%1").arg(mLdapClient->clientNumber()), mWeight);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        group.syncNow();
+#else
         group.sync();
+#endif
     }
 
     [[nodiscard]] bool hasEnableSupport() const override

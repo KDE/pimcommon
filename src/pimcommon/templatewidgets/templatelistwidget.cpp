@@ -16,6 +16,7 @@
 #include <KSharedConfig>
 #include <QIcon>
 #include <QMenu>
+#include <kconfig_version.h>
 
 #include <QDropEvent>
 #include <QFileDialog>
@@ -263,7 +264,11 @@ public:
         }
         KConfigGroup group = configFile->group(QStringLiteral("template"));
         group.writeEntry("templateCount", numberOfTemplate);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        configFile->syncNow();
+#else
         configFile->sync();
+#endif
     }
 
     void save()

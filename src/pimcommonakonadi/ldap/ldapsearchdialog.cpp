@@ -10,6 +10,7 @@
 #include "ldapsearchdialog.h"
 
 #include <KLDAPCore/LdapClient>
+#include <kconfig_version.h>
 
 #include <KLDAPCore/LdapClientSearchConfig>
 #include <KLDAPCore/LdapSearchClientReadConfigServerJob>
@@ -758,13 +759,25 @@ void LdapSearchDialog::LdapSearchDialogPrivate::saveSettings()
 
     KConfigGroup groupHeader(config, QStringLiteral("Headers"));
     groupHeader.writeEntry("HeaderState", mResultView->horizontalHeader()->saveState());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    groupHeader.syncNow();
+#else
     groupHeader.sync();
+#endif
 
     KConfigGroup size(config, QStringLiteral("Size"));
     size.writeEntry("Size", q->size());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    size.syncNow();
+#else
     size.sync();
+#endif
 
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 }
 
 void LdapSearchDialog::LdapSearchDialogPrivate::cancelQuery()

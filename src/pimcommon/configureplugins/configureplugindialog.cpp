@@ -13,6 +13,7 @@
 #include <QPushButton>
 #include <QVBoxLayout>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+#include <kconfig_version.h>
 
 using namespace Qt::Literals::StringLiterals;
 using namespace PimCommon;
@@ -95,7 +96,11 @@ void ConfigurePluginDialog::saveConfig()
 {
     KConfigGroup group(KSharedConfig::openStateConfig(), QStringLiteral("ConfigurePluginDialog"));
     group.writeEntry("Size", size());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
 }
 
 #include "moc_configureplugindialog.cpp"

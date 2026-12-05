@@ -20,6 +20,7 @@
 #include "addressline/recentaddress/recentaddresses.h"
 
 #include <KContacts/VCardConverter>
+#include <kconfig_version.h>
 
 #include <KConfigGroup>
 #include <QUrl>
@@ -708,7 +709,11 @@ bool AddresseeLineEdit::eventFilter(QObject *object, QEvent *event)
                             QStringList blackList = group.readEntry("BalooBackList", QStringList());
                             blackList << newEmailToBlacklist;
                             group.writeEntry("BalooBackList", blackList);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+                            group.syncNow();
+#else
                             group.sync();
+#endif
 
                             // reload the blacklist
                             updateBalooBlackList();

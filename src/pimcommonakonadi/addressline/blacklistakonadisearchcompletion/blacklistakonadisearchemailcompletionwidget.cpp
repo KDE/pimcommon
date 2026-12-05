@@ -13,6 +13,7 @@
 #include "blacklistakonadisearchemailutil.h"
 #include "blacklistakonadisearchemailwarning.h"
 #include <KLineEditEventHandler>
+#include <kconfig_version.h>
 
 #include "pimcommonakonadi_debug.h"
 #include <KConfigGroup>
@@ -187,7 +188,11 @@ void BlackListAkonadiSearchEmailCompletionWidget::save()
         group.writeEntry("ExcludeDomain", newExcludeDomain);
         mEmailList->setExcludeDomains(newExcludeDomain);
         mOriginalExcludeDomain = newExcludeDomain;
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+        group.syncNow();
+#else
         group.sync();
+#endif
     }
     config->reparseConfiguration();
 }
@@ -204,7 +209,11 @@ void BlackListAkonadiSearchEmailCompletionWidget::slotSaveChanges()
     util.setNewBlackList(result);
     blackList = util.createNewBlackList();
     group.writeEntry("BalooBackList", blackList);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    group.syncNow();
+#else
     group.sync();
+#endif
     mEmailList->setEmailBlackList(blackList);
     slotSearch();
 }
