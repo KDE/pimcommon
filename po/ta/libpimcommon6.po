@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pimcommon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-29 18:36+0000\n"
+"POT-Creation-Date: 2026-12-05 18:49+0000\n"
 "PO-Revision-Date: 2026-01-31 17:00+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -93,78 +93,78 @@ msgctxt "@label:textbox"
 msgid "Name:"
 msgstr "பெயர்:"
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:78
+#: pimcommon/templatewidgets/templatelistwidget.cpp:79
 #, kde-format
 msgid "Do you want to delete selected template?"
 msgstr "தேர்ந்தெடுத்துள்ள வார்ப்புருவை உறுதியாக நீக்க வேண்டுமா?"
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:79
+#: pimcommon/templatewidgets/templatelistwidget.cpp:80
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete template"
 msgstr "வார்ப்புருவை நீக்கு"
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:146
+#: pimcommon/templatewidgets/templatelistwidget.cpp:147
 #, kde-format
 msgid "Import Template"
 msgstr "வார்ப்புருவை இறக்குமதி செய்"
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:155
+#: pimcommon/templatewidgets/templatelistwidget.cpp:156
 #, kde-format
 msgid "Export Template"
 msgstr "வார்ப்புருவை ஏற்றுமதி செய்"
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:169
+#: pimcommon/templatewidgets/templatelistwidget.cpp:170
 #, kde-format
 msgid "Insert template"
 msgstr "வார்ப்புருவை நுழை"
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:175
+#: pimcommon/templatewidgets/templatelistwidget.cpp:176
 #, kde-format
 msgid "Add..."
 msgstr "சேர்..."
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:181
+#: pimcommon/templatewidgets/templatelistwidget.cpp:182
 #, kde-format
 msgid "Show..."
 msgstr "காட்டு..."
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:181
+#: pimcommon/templatewidgets/templatelistwidget.cpp:182
 #, kde-format
 msgid "Modify..."
 msgstr "திருத்து…"
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:184
+#: pimcommon/templatewidgets/templatelistwidget.cpp:185
 #, kde-format
 msgid "Duplicate"
 msgstr "நகலெடு"
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:190
+#: pimcommon/templatewidgets/templatelistwidget.cpp:191
 #, kde-format
 msgid "Remove"
 msgstr "நீக்கு"
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:197
+#: pimcommon/templatewidgets/templatelistwidget.cpp:198
 #, kde-format
 msgid "Export..."
 msgstr "ஏற்றுமதி…"
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:201
+#: pimcommon/templatewidgets/templatelistwidget.cpp:202
 #, kde-format
 msgid "Import..."
 msgstr "இறக்குமதி…"
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:208
+#: pimcommon/templatewidgets/templatelistwidget.cpp:209
 #, kde-format
 msgid "Download new Templates..."
 msgstr "புதிய வார்ப்புருக்களை பதிவிறக்கு..."
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:243
+#: pimcommon/templatewidgets/templatelistwidget.cpp:244
 #, kde-format
 msgid "'%1' is not a template file"
 msgstr "'%1' வார்ப்புருக்கோப்பு இல்லை"
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:243
+#: pimcommon/templatewidgets/templatelistwidget.cpp:244
 #, kde-format
 msgid "Load Template"
 msgstr "வார்ப்புருவை ஏற்று"
@@ -494,49 +494,49 @@ msgctxt "@option:check"
 msgid "Apply permissions on all &subfolders."
 msgstr "&அனைத்து சாரடைவுகளுக்கும் அனுமதிகளை செய்லபடுத்து."
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:327
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:328
 #, kde-format
 msgid "vCard Import Failed"
 msgstr "vCard இறக்குமதி தோல்வியடைந்தது"
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:328
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:329
 #, kde-format
 msgid "<qt>Unable to access <b>%1</b>.</qt>"
 msgstr "<qt><b>%1</b> தனை அணுக முடியவில்லை.</qt>"
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:448
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:449
 #, kde-format
 msgid "Select email from contact"
 msgstr "தொடர்பிலிருந்து மின்னஞ்சலை தேர்ந்தெடு"
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:566
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:567
 #, kde-format
 msgctxt "@action"
 msgid "Show Organization Unit for LDAP results"
 msgstr ""
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:574
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:575
 #, kde-format
 msgid "Configure Completion..."
 msgstr "நிரப்பலை அமை..."
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:578
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:579
 #, kde-format
 msgid "Automatically expand groups"
 msgstr "குழுக்களை தானாக விரிவுபடுத்து"
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:584
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:585
 #, kde-format
 msgid "Expand Groups..."
 msgstr "குழுக்களை விரிவுபடுத்து"
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:618
-#: pimcommonakonadi/addressline/completionorder/completionorderwidget.cpp:311
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:619
+#: pimcommonakonadi/addressline/completionorder/completionorderwidget.cpp:316
 #, kde-format
 msgid "Recent Addresses"
 msgstr "சமீப முகவரிகள்"
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:701
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:702
 #, kde-format
 msgid "Add to Blacklist"
 msgstr "தடுப்புப்பட்டியலில் சேர்"
@@ -554,64 +554,64 @@ msgstr "உங்கள் தரவில் கண்டுபிடித்�
 msgid "LDAP server: %1"
 msgstr "LDAP சேவையகம்: %1"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:40
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:41
 #, kde-format
 msgctxt "@action:button"
 msgid "Show Blacklisted Emails"
 msgstr "தடுத்த மின்னஞ்சல்களை காட்டு"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:41
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:42
 #, kde-format
 msgctxt "@label:textbox"
 msgid "<qt><a href=\"more_result\">More result...</a></qt>"
 msgstr "<qt><a href=\"more_result\">கூடுதல் முடிவுகள்...</a></qt>"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:50
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:51
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Research is done from 3 characters"
 msgstr "தேடுவதற்கு மூன்று எழுத்துகளாவது இருக்க வேண்டும்"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:95
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:96
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Exclude domain names:"
 msgstr "இந்த ஆள்களங்களைத் தவிர்:"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:103
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:104
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Separate domain with '%1'"
 msgstr "'%1'-ஆல் அள்களங்களைப் பிரிக்கவும்"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:109
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:110
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Exclude email with Regular Expression:"
 msgstr "இச்சுருங்குறித் தொடருடன் பொருந்தும் மின்னஞ்சலை உட்படுத்தாதே:"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:117
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:118
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Separate regular expression with '%1'"
 msgstr "'%1' தனைக் கொண்டு சுருங்குறித் தொடர்களைப் பிரிக்குவும்"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:129
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:130
 #, kde-format
 msgid "Select"
 msgstr "தேர்ந்தெடு"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:131
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:132
 #, kde-format
 msgid "Unselect"
 msgstr "தேர்வுகளை நிராகரி"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:280
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:289
 #, kde-format
 msgid "No email found."
 msgstr "எந்த மின்னஞ்சலும் கண்டுபிடிக்கப்படவில்லை."
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:282
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:291
 #, kde-format
 msgid "1 email found"
 msgid_plural "%1 emails found"
@@ -668,18 +668,18 @@ msgstr "சமீப முகவரி"
 msgid "Blacklist Email Address"
 msgstr "மின்னஞ்சல் முகவரியை தடு"
 
-#: pimcommonakonadi/addressline/completionorder/completionorderwidget.cpp:54
+#: pimcommonakonadi/addressline/completionorder/completionorderwidget.cpp:55
 #, kde-format
 msgid "LDAP server %1"
 msgstr "LDAP சேவையகம் %1"
 
-#: pimcommonakonadi/addressline/completionorder/completionorderwidget.cpp:259
+#: pimcommonakonadi/addressline/completionorder/completionorderwidget.cpp:264
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Move Up"
 msgstr "மேலே நகர்த்து"
 
-#: pimcommonakonadi/addressline/completionorder/completionorderwidget.cpp:268
+#: pimcommonakonadi/addressline/completionorder/completionorderwidget.cpp:273
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Move Down"
@@ -849,256 +849,256 @@ msgctxt "@title:window"
 msgid "Select Multiple Folders"
 msgstr "பல அடைவுகளில் தேடுவது"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:94
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:95
 #, kde-format
 msgctxt "@item LDAP search key"
 msgid "Title"
 msgstr "தலைப்பு"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:95
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:340
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:96
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:341
 #, kde-format
 msgid "Full Name"
 msgstr "முழுப்பெயர்"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:96
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:97
 #, kde-format
 msgctxt "@item LDAP search key"
 msgid "Email"
 msgstr "மின்னஞ்சல்"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:97
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:344
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:98
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:345
 #, kde-format
 msgid "Home Number"
 msgstr "இல்ல தொலைபேசி எண்"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:98
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:346
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:99
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:347
 #, kde-format
 msgid "Work Number"
 msgstr "வேலையிட தொலைபேசி எண்"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:99
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:348
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:100
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:349
 #, kde-format
 msgid "Mobile Number"
 msgstr "கைபேசி எண்"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:100
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:350
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:101
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:351
 #, kde-format
 msgid "Fax Number"
 msgstr "தொலைநகலி எண்"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:101
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:102
 #, kde-format
 msgid "Pager"
 msgstr ""
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:102
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:356
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:103
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:357
 #, kde-format
 msgid "Street"
 msgstr "தெரு"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:103
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:104
 #, kde-format
 msgctxt "@item LDAP search key"
 msgid "State"
 msgstr "மாநிலம்"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:104
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:360
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:105
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:361
 #, kde-format
 msgid "Country"
 msgstr "நாடு"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:105
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:366
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:106
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:367
 #, kde-format
 msgid "City"
 msgstr "ஊர்"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:106
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:354
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:107
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:355
 #, kde-format
 msgid "Organization"
 msgstr "அமைப்பு"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:107
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:352
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:108
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:353
 #, kde-format
 msgid "Company"
 msgstr "நிறுவனம்"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:108
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:368
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:109
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:369
 #, kde-format
 msgid "Department"
 msgstr "பிரிவு"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:109
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:362
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:110
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:363
 #, kde-format
 msgid "Zip Code"
 msgstr "அஞ்சல் குறியீட்டு எண்"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:110
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:364
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:111
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:365
 #, kde-format
 msgid "Postal Address"
 msgstr "அஞ்சல் முகவரி"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:111
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:370
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:112
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:371
 #, kde-format
 msgid "Description"
 msgstr "விவரணம்"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:112
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:372
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:113
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:373
 #, kde-format
 msgid "User ID"
 msgstr "பயனர் அடையாளம்"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:342
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:343
 #, kde-format
 msgctxt "@title:column Column containing email addresses"
 msgid "Email"
 msgstr "மின்னஞ்சல்"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:358
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:359
 #, kde-format
 msgctxt "@title:column Column containing the residential state of the address"
 msgid "State"
 msgstr "மாநிலம்"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:374
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:375
 #, kde-format
 msgctxt "@title:column Column containing title of the person"
 msgid "Title"
 msgstr "பொறுப்பு"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:510
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:511
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Contacts from LDAP"
 msgstr "LDAP-யிலிருந்து தொடர்புகளை இறக்குமதி செய்"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:533
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:534
 #, kde-format
 msgid "Search for Addresses in Directory"
 msgstr "அடைவில் முகவரிகளைத் தேடு"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:538
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:539
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Search for:"
 msgstr "இதைக் கண்டுபிடி:"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:546
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:547
 #, kde-format
 msgctxt "In LDAP attribute"
 msgid "in"
 msgstr "இதில்:"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:550
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:551
 #, kde-format
 msgctxt "@item:inlistbox Name of the contact"
 msgid "Name"
 msgstr "பெயர்"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:551
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:552
 #, kde-format
 msgctxt "@item:inlistbox email address of the contact"
 msgid "Email"
 msgstr "மின்னஞ்சல்"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:552
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:553
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Home Number"
 msgstr "இல்ல தொலைபேசி எண்"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:553
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:554
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Work Number"
 msgstr "வேலையிட தொலைபேசி எண்"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:555
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:556
 #, kde-format
 msgctxt "@action:button Start searching"
 msgid "&Search"
 msgstr "&தேடு"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:573
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:574
 #, kde-format
 msgctxt "@option:check"
 msgid "Recursive search"
 msgstr "சார்ந்தவற்றிலும் தேடு"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:578
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:579
 #, kde-format
 msgid "Contains"
 msgstr "இதைக் கொண்டது"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:579
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:580
 #, kde-format
 msgid "Starts With"
 msgstr "இத்துடன் தொடங்குகிறது"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:589
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:590
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search in result"
 msgstr "முடிவுகளில் தேடு"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:620
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:621
 #, kde-format
 msgid "Searching..."
 msgstr "தேடுகிறது..."
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:624
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:625
 #, kde-format
 msgctxt "@action:button"
 msgid "Select All"
 msgstr "அனைத்தையும் தேர்ந்தெடு"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:628
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:629
 #, kde-format
 msgctxt "@action:button"
 msgid "Unselect All"
 msgstr "அனைத்து தேர்வுகளை நிராகரி"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:635
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:636
 #, kde-format
 msgid "Add Selected"
 msgstr "தேர்ந்தெடுத்துள்ளவற்றை சேர்"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:636
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:637
 #, kde-format
 msgid "Configure LDAP Servers..."
 msgstr "LDAP சேவையகங்களை அமை..."
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:671
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:672
 #, kde-format
 msgid "Copy"
 msgstr "நகலெடு"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:798
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:811
 #, kde-format
 msgid "You must select an LDAP server before searching."
 msgstr "தேடுமுன் LDAP சேவையகத்தைத் தேர்ந்தெடுக்க வேண்டும்."
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:905
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:918
 #, kde-format
 msgctxt "arguments are host name, datetime"
 msgid "Imported from LDAP directory %1 on %2"
 msgstr "%2 தனிலுள்ள %1 LDAP அடைவிலிருந்து இறக்குமதி செய்யப்பட்டுள்ளது"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:924
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:937
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure the Address Book LDAP Settings"

@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libpimcommon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-29 18:36+0000\n"
+"POT-Creation-Date: 2026-12-05 18:49+0000\n"
 "PO-Revision-Date: 2025-12-18 06:33-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -99,78 +99,78 @@ msgctxt "@label:textbox"
 msgid "Name:"
 msgstr "Nome:"
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:78
+#: pimcommon/templatewidgets/templatelistwidget.cpp:79
 #, kde-format
 msgid "Do you want to delete selected template?"
 msgstr "Deseja remover o modelo selecionado?"
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:79
+#: pimcommon/templatewidgets/templatelistwidget.cpp:80
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete template"
 msgstr "Remover modelo"
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:146
+#: pimcommon/templatewidgets/templatelistwidget.cpp:147
 #, kde-format
 msgid "Import Template"
 msgstr "Importar modelo"
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:155
+#: pimcommon/templatewidgets/templatelistwidget.cpp:156
 #, kde-format
 msgid "Export Template"
 msgstr "Exportar modelo"
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:169
+#: pimcommon/templatewidgets/templatelistwidget.cpp:170
 #, kde-format
 msgid "Insert template"
 msgstr "Inserir modelo"
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:175
+#: pimcommon/templatewidgets/templatelistwidget.cpp:176
 #, kde-format
 msgid "Add..."
 msgstr "Adicionar..."
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:181
+#: pimcommon/templatewidgets/templatelistwidget.cpp:182
 #, kde-format
 msgid "Show..."
 msgstr "Mostrar..."
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:181
+#: pimcommon/templatewidgets/templatelistwidget.cpp:182
 #, kde-format
 msgid "Modify..."
 msgstr "Modificar..."
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:184
+#: pimcommon/templatewidgets/templatelistwidget.cpp:185
 #, kde-format
 msgid "Duplicate"
 msgstr "Duplicar"
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:190
+#: pimcommon/templatewidgets/templatelistwidget.cpp:191
 #, kde-format
 msgid "Remove"
 msgstr "Remover"
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:197
+#: pimcommon/templatewidgets/templatelistwidget.cpp:198
 #, kde-format
 msgid "Export..."
 msgstr "Exportar..."
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:201
+#: pimcommon/templatewidgets/templatelistwidget.cpp:202
 #, kde-format
 msgid "Import..."
 msgstr "Importar..."
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:208
+#: pimcommon/templatewidgets/templatelistwidget.cpp:209
 #, kde-format
 msgid "Download new Templates..."
 msgstr "Baixar novos modelos..."
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:243
+#: pimcommon/templatewidgets/templatelistwidget.cpp:244
 #, kde-format
 msgid "'%1' is not a template file"
 msgstr "'%1' não é um arquivo de modelo"
 
-#: pimcommon/templatewidgets/templatelistwidget.cpp:243
+#: pimcommon/templatewidgets/templatelistwidget.cpp:244
 #, kde-format
 msgid "Load Template"
 msgstr "Carregar modelo"
@@ -503,49 +503,49 @@ msgctxt "@option:check"
 msgid "Apply permissions on all &subfolders."
 msgstr "Aplicar as permissões em todas as &subpastas."
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:327
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:328
 #, kde-format
 msgid "vCard Import Failed"
 msgstr "Falha ao importar o vCard"
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:328
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:329
 #, kde-format
 msgid "<qt>Unable to access <b>%1</b>.</qt>"
 msgstr "<qt>Não é possível acessar a <b>%1</b>.</qt>"
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:448
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:449
 #, kde-format
 msgid "Select email from contact"
 msgstr "Selecionar e-mail a partir do contato"
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:566
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:567
 #, kde-format
 msgctxt "@action"
 msgid "Show Organization Unit for LDAP results"
 msgstr "Mostrar a Unidade Organizacional nos resultados do LDAP"
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:574
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:575
 #, kde-format
 msgid "Configure Completion..."
 msgstr "Configurar autocompletar..."
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:578
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:579
 #, kde-format
 msgid "Automatically expand groups"
 msgstr "Expandir os grupos automaticamente"
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:584
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:585
 #, kde-format
 msgid "Expand Groups..."
 msgstr "Expandir grupos..."
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:618
-#: pimcommonakonadi/addressline/completionorder/completionorderwidget.cpp:311
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:619
+#: pimcommonakonadi/addressline/completionorder/completionorderwidget.cpp:316
 #, kde-format
 msgid "Recent Addresses"
 msgstr "Endereços recentes"
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:701
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:702
 #, kde-format
 msgid "Add to Blacklist"
 msgstr "Adicionar à lista de proibições"
@@ -563,64 +563,64 @@ msgstr "Contatos encontrados nos seus dados"
 msgid "LDAP server: %1"
 msgstr "Servidor LDAP: %1"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:40
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:41
 #, kde-format
 msgctxt "@action:button"
 msgid "Show Blacklisted Emails"
 msgstr "Mostrar e-mails da lista de proibições"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:41
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:42
 #, kde-format
 msgctxt "@label:textbox"
 msgid "<qt><a href=\"more_result\">More result...</a></qt>"
 msgstr "<qt><a href=\"more_result\">Mais resultados...</a></qt>"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:50
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:51
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Research is done from 3 characters"
 msgstr "A pesquisa é feita a partir de 3 caracteres"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:95
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:96
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Exclude domain names:"
 msgstr "Excluir nomes de domínio:"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:103
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:104
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Separate domain with '%1'"
 msgstr "Domínio separado com '%1'"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:109
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:110
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Exclude email with Regular Expression:"
 msgstr "Excluir e-mail com a expressão regular:"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:117
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:118
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Separate regular expression with '%1'"
 msgstr "Separar expressão regular com '%1'"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:129
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:130
 #, kde-format
 msgid "Select"
 msgstr "Selecionar"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:131
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:132
 #, kde-format
 msgid "Unselect"
 msgstr "Desmarcar"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:280
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:289
 #, kde-format
 msgid "No email found."
 msgstr "Nenhum e-mail encontrado."
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:282
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:291
 #, kde-format
 msgid "1 email found"
 msgid_plural "%1 emails found"
@@ -677,18 +677,18 @@ msgstr "Endereço recente"
 msgid "Blacklist Email Address"
 msgstr "Proibir endereço de e-mail"
 
-#: pimcommonakonadi/addressline/completionorder/completionorderwidget.cpp:54
+#: pimcommonakonadi/addressline/completionorder/completionorderwidget.cpp:55
 #, kde-format
 msgid "LDAP server %1"
 msgstr "Servidor LDAP %1"
 
-#: pimcommonakonadi/addressline/completionorder/completionorderwidget.cpp:259
+#: pimcommonakonadi/addressline/completionorder/completionorderwidget.cpp:264
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Move Up"
 msgstr "Mover para cima"
 
-#: pimcommonakonadi/addressline/completionorder/completionorderwidget.cpp:268
+#: pimcommonakonadi/addressline/completionorder/completionorderwidget.cpp:273
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Move Down"
@@ -872,256 +872,256 @@ msgctxt "@title:window"
 msgid "Select Multiple Folders"
 msgstr "Selecionar várias pastas"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:94
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:95
 #, kde-format
 msgctxt "@item LDAP search key"
 msgid "Title"
 msgstr "Título"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:95
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:340
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:96
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:341
 #, kde-format
 msgid "Full Name"
 msgstr "Nome completo"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:96
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:97
 #, kde-format
 msgctxt "@item LDAP search key"
 msgid "Email"
 msgstr "E-mail"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:97
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:344
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:98
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:345
 #, kde-format
 msgid "Home Number"
 msgstr "Número residencial"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:98
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:346
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:99
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:347
 #, kde-format
 msgid "Work Number"
 msgstr "Número comercial"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:99
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:348
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:100
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:349
 #, kde-format
 msgid "Mobile Number"
 msgstr "Número do celular"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:100
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:350
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:101
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:351
 #, kde-format
 msgid "Fax Number"
 msgstr "Número do fax"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:101
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:102
 #, kde-format
 msgid "Pager"
 msgstr "Pager"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:102
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:356
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:103
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:357
 #, kde-format
 msgid "Street"
 msgstr "Rua"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:103
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:104
 #, kde-format
 msgctxt "@item LDAP search key"
 msgid "State"
 msgstr "Estado"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:104
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:360
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:105
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:361
 #, kde-format
 msgid "Country"
 msgstr "País"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:105
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:366
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:106
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:367
 #, kde-format
 msgid "City"
 msgstr "Cidade"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:106
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:354
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:107
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:355
 #, kde-format
 msgid "Organization"
 msgstr "Organização"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:107
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:352
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:108
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:353
 #, kde-format
 msgid "Company"
 msgstr "Empresa"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:108
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:368
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:109
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:369
 #, kde-format
 msgid "Department"
 msgstr "Departamento"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:109
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:362
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:110
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:363
 #, kde-format
 msgid "Zip Code"
 msgstr "CEP"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:110
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:364
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:111
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:365
 #, kde-format
 msgid "Postal Address"
 msgstr "Endereço postal"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:111
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:370
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:112
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:371
 #, kde-format
 msgid "Description"
 msgstr "Descrição"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:112
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:372
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:113
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:373
 #, kde-format
 msgid "User ID"
 msgstr "ID do usuário"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:342
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:343
 #, kde-format
 msgctxt "@title:column Column containing email addresses"
 msgid "Email"
 msgstr "E-mail"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:358
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:359
 #, kde-format
 msgctxt "@title:column Column containing the residential state of the address"
 msgid "State"
 msgstr "Estado"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:374
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:375
 #, kde-format
 msgctxt "@title:column Column containing title of the person"
 msgid "Title"
 msgstr "Título"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:510
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:511
 #, kde-format
 msgctxt "@title:window"
 msgid "Import Contacts from LDAP"
 msgstr "Importar contatos do LDAP"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:533
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:534
 #, kde-format
 msgid "Search for Addresses in Directory"
 msgstr "Procurar endereços na pasta"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:538
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:539
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Search for:"
 msgstr "Pesquisar por:"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:546
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:547
 #, kde-format
 msgctxt "In LDAP attribute"
 msgid "in"
 msgstr "em"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:550
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:551
 #, kde-format
 msgctxt "@item:inlistbox Name of the contact"
 msgid "Name"
 msgstr "Nome"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:551
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:552
 #, kde-format
 msgctxt "@item:inlistbox email address of the contact"
 msgid "Email"
 msgstr "E-mail"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:552
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:553
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Home Number"
 msgstr "Número residencial"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:553
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:554
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Work Number"
 msgstr "Número comercial"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:555
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:556
 #, kde-format
 msgctxt "@action:button Start searching"
 msgid "&Search"
 msgstr "Pe&squisar"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:573
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:574
 #, kde-format
 msgctxt "@option:check"
 msgid "Recursive search"
 msgstr "Pesquisa recursiva"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:578
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:579
 #, kde-format
 msgid "Contains"
 msgstr "Contém"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:579
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:580
 #, kde-format
 msgid "Starts With"
 msgstr "Começa com"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:589
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:590
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search in result"
 msgstr "Pesquisar no resultado"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:620
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:621
 #, kde-format
 msgid "Searching..."
 msgstr "Pesquisando..."
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:624
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:625
 #, kde-format
 msgctxt "@action:button"
 msgid "Select All"
 msgstr "Selecionar tudo"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:628
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:629
 #, kde-format
 msgctxt "@action:button"
 msgid "Unselect All"
 msgstr "Desmarcar tudo"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:635
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:636
 #, kde-format
 msgid "Add Selected"
 msgstr "Adicionar selecionado"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:636
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:637
 #, kde-format
 msgid "Configure LDAP Servers..."
 msgstr "Configurar servidores LDAP..."
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:671
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:672
 #, kde-format
 msgid "Copy"
 msgstr "Copiar"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:798
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:811
 #, kde-format
 msgid "You must select an LDAP server before searching."
 msgstr "Você precisa selecionar um servidor LDAP antes de pesquisar."
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:905
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:918
 #, kde-format
 msgctxt "arguments are host name, datetime"
 msgid "Imported from LDAP directory %1 on %2"
 msgstr "Importado da pasta LDAP %1 em %2"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:924
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:937
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure the Address Book LDAP Settings"
