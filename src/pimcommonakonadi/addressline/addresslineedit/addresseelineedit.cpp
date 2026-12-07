@@ -663,14 +663,14 @@ int AddresseeLineEdit::addCompletionSource(const QString &source, int weight)
 
 bool AddresseeLineEdit::eventFilter(QObject *object, QEvent *event)
 {
-    if (object == d->mCompletionBoxContextMenu && event->type() == QEvent::MouseButtonPress) {
+    if (event->type() == QEvent::MouseButtonPress && object == d->mCompletionBoxContextMenu) {
         // We need this filtering otherwise the KCompletionBox::eventFilter will eat the click as "closing the popup because you clicked outside of it"
         return static_cast<QObject *>(d->mCompletionBoxContextMenu)->event(event);
     }
 
-    if (d->completionInitialized() && (object == completionBox() || completionBox()->findChild<QWidget *>(object->objectName()) == object)) {
-        if (event->type() == QEvent::MouseButtonPress || event->type() == QEvent::MouseMove || event->type() == QEvent::MouseButtonRelease
-            || event->type() == QEvent::MouseButtonDblClick) {
+    if (event->type() == QEvent::MouseButtonPress || event->type() == QEvent::MouseMove || event->type() == QEvent::MouseButtonRelease
+        || event->type() == QEvent::MouseButtonDblClick) {
+        if (d->completionInitialized() && (object == completionBox() || completionBox()->findChild<QWidget *>(object->objectName()) == object)) {
             const QMouseEvent *mouseEvent = static_cast<QMouseEvent *>(event);
             // find list box item at the event position
             QListWidgetItem *item = completionBox()->itemAt(mouseEvent->pos());
