@@ -17,18 +17,13 @@
 
 namespace PimCommon
 {
+class BroadcastStatusPrivate;
 /*!
  * \class PimCommon::BroadcastStatus
  * \brief The BroadcastStatus class provides a singleton which broadcasts status messages
  * \inmodule PimCommon
  * \inheaderfile PimCommon/BroadcastStatus
  * \author Don Sanders <sanders@kde.org>
- */
-class BroadcastStatusPrivate;
-/*!
- * \class PimCommon::BroadcastStatus
- * \inmodule PimCommon
- * \inheaderfile PimCommon/BroadcastStatus
  */
 class PIMCOMMON_EXPORT BroadcastStatus : public QObject
 {

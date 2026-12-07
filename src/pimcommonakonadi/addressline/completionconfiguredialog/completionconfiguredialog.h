@@ -21,7 +21,7 @@ namespace PimCommon
 {
 class CompletionConfigureDialogPrivate;
 /*!
- * \class PimCommon::PimCommon::CompletionConfigureDialog
+ * \class PimCommon::CompletionConfigureDialog
  * \brief The CompletionConfigureDialog class provides configuration for address completion
  * \inmodule PimCommonAkonadi
  * \inheaderfile PimCommonAkonadi/CompletionConfigureDialog
