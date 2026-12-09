@@ -21,9 +21,7 @@ NetworkManager::NetworkManager(QObject *parent)
     refreshStatus();
 }
 
-NetworkManager::~NetworkManager()
-{
-}
+NetworkManager::~NetworkManager() = default;
 
 NetworkManager *NetworkManager::self()
 {
