@@ -168,17 +168,18 @@ void RenameFileDialog::slotRenamePressed()
         return;
     }
 
+    const QUrl url = newName();
     bool fileExists = false;
-    if (newName().isLocalFile()) {
-        fileExists = QFile::exists(newName().path());
+    if (url.isLocalFile()) {
+        fileExists = QFile::exists(url.path());
     } else {
-        auto job = KIO::stat(newName(), KIO::StatJob::DestinationSide, KIO::StatBasic);
+        auto job = KIO::stat(url, KIO::StatJob::DestinationSide, KIO::StatBasic);
         KJobWidgets::setWindow(job, this);
         fileExists = job->exec();
     }
 
     if (fileExists) {
-        KMessageBox::error(this, i18n("This filename \"%1\" already exists.", newName().toDisplayString(QUrl::PreferLocalFile)), i18n("File already exists"));
+        KMessageBox::error(this, i18n("This filename \"%1\" already exists.", url.toDisplayString(QUrl::PreferLocalFile)), i18n("File already exists"));
         return;
     }
     done(RENAMEFILE_RENAME);
