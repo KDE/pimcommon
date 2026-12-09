@@ -63,7 +63,6 @@ private:
     PIMCOMMON_NO_EXPORT void slotDirectoryChanged();
     PIMCOMMON_NO_EXPORT void loadTemplates(bool init = false);
     PIMCOMMON_NO_EXPORT void initTemplatesDirectories(const QString &templatesRelativePath);
-    [[nodiscard]] PIMCOMMON_NO_EXPORT TemplateInfo loadTemplate(const QString &themePath, const QString &defaultDesktopFileName);
 
     std::unique_ptr<TemplateManagerPrivate> const d;
 };
