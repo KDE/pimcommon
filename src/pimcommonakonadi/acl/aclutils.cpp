@@ -59,7 +59,7 @@ QString AclUtils::permissionsToUserString(KIMAP::Acl::Rights permissions)
     const uint maxSize(sizeof(standardPermissions) / sizeof(*standardPermissions));
     for (uint i = 0; i < maxSize; ++i) {
         if (KIMAP::Acl::normalizedRights(permissions) == standardPermissions[i].permissions) {
-            return KLocalizedString(standardPermissions[i].userString).toString();
+            return standardPermissions[i].userString.toString();
         }
     }
 
