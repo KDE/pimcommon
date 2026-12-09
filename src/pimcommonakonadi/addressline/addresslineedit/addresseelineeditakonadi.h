@@ -5,6 +5,7 @@
 */
 
 #pragma once
+#include <memory>
 
 namespace Akonadi
 {
@@ -26,6 +27,6 @@ public:
     [[nodiscard]] Akonadi::Session *akonadiSession() const;
 
 private:
-    mutable Akonadi::Session *m_akonadiSession = nullptr;
+    mutable std::unique_ptr<Akonadi::Session> m_akonadiSession;
 };
 }

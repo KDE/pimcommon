@@ -16,7 +16,7 @@ AddresseeLineEditAkonadi::~AddresseeLineEditAkonadi() = default;
 Akonadi::Session *AddresseeLineEditAkonadi::akonadiSession() const
 {
     if (!m_akonadiSession) {
-        m_akonadiSession = new Akonadi::Session("contactsCompletionSession");
+        m_akonadiSession = std::make_unique<Akonadi::Session>("contactsCompletionSession");
     }
-    return m_akonadiSession;
+    return m_akonadiSession.get();
 }
