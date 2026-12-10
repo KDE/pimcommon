@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:49+0000\n"
+"POT-Creation-Date: 2026-12-09 18:56+0000\n"
 "PO-Revision-Date: 2013-11-07 03:48+0600\n"
 "Last-Translator: Sairan Kikkarin <sairan@computer.org>\n"
 "Language-Team: Kazakh <kde-i18n-doc@kde.org>\n"
@@ -37,12 +37,6 @@ msgstr ""
 #| msgid "Name:"
 msgid "Share On..."
 msgstr "Атауы:"
-
-#: pimcommon/shareserviceurl/shareserviceurlmanager.cpp:39
-#, kde-format
-msgctxt "@action:inmenu Share On..."
-msgid "%1"
-msgstr ""
 
 #: pimcommon/shareserviceurl/shareserviceurlmanager.cpp:82
 #, kde-format
@@ -308,12 +302,12 @@ msgctxt "@option:check"
 msgid "Appl&y to All"
 msgstr "Бүкіліне қол&дану"
 
-#: pimcommon/widgets/renamefiledialog.cpp:181
+#: pimcommon/widgets/renamefiledialog.cpp:182
 #, kde-format
 msgid "This filename \"%1\" already exists."
 msgstr "\"%1\" деген файл бар екен"
 
-#: pimcommon/widgets/renamefiledialog.cpp:181
+#: pimcommon/widgets/renamefiledialog.cpp:182
 #, kde-format
 msgid "File already exists"
 msgstr "Файл бар екен"

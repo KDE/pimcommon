@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pimcommon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:49+0000\n"
+"POT-Creation-Date: 2026-12-09 18:56+0000\n"
 "PO-Revision-Date: 2024-12-20 21:53+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -41,12 +41,6 @@ msgstr ""
 #, kde-format
 msgid "Share On..."
 msgstr "Share On..."
-
-#: pimcommon/shareserviceurl/shareserviceurlmanager.cpp:39
-#, kde-format
-msgctxt "@action:inmenu Share On..."
-msgid "%1"
-msgstr "%1"
 
 #: pimcommon/shareserviceurl/shareserviceurlmanager.cpp:82
 #, kde-format
@@ -299,12 +293,12 @@ msgctxt "@option:check"
 msgid "Appl&y to All"
 msgstr "Appl&y to All इति"
 
-#: pimcommon/widgets/renamefiledialog.cpp:181
+#: pimcommon/widgets/renamefiledialog.cpp:182
 #, kde-format
 msgid "This filename \"%1\" already exists."
 msgstr "एतत् सञ्चिकानाम \"%1\" पूर्वमेव अस्ति ।"
 
-#: pimcommon/widgets/renamefiledialog.cpp:181
+#: pimcommon/widgets/renamefiledialog.cpp:182
 #, kde-format
 msgid "File already exists"
 msgstr "सञ्चिका पूर्वमेव अस्ति"
@@ -1167,6 +1161,10 @@ msgstr "संसाधनस्थापनं सम्पन्नम्।"
 #, kde-format
 msgid "Failed to create resource instance: %1"
 msgstr "संसाधनदृष्टान्तं निर्मातुं असफलम्: %1"
+
+#~ msgctxt "@action:inmenu Share On..."
+#~ msgid "%1"
+#~ msgstr "%1"
 
 #~ msgid "Pocket"
 #~ msgstr "जेब"

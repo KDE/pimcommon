@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libpimcommon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:49+0000\n"
+"POT-Creation-Date: 2026-12-09 18:56+0000\n"
 "PO-Revision-Date: 2012-10-25 00:10-0700\n"
 "Last-Translator: Japanese KDE translation team <kde-jp@kde.org>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -32,12 +32,6 @@ msgstr ""
 #: pimcommon/shareserviceurl/shareserviceurlmanager.cpp:36
 #, kde-format
 msgid "Share On..."
-msgstr ""
-
-#: pimcommon/shareserviceurl/shareserviceurlmanager.cpp:39
-#, kde-format
-msgctxt "@action:inmenu Share On..."
-msgid "%1"
 msgstr ""
 
 #: pimcommon/shareserviceurl/shareserviceurlmanager.cpp:82
@@ -283,12 +277,12 @@ msgctxt "@option:check"
 msgid "Appl&y to All"
 msgstr ""
 
-#: pimcommon/widgets/renamefiledialog.cpp:181
+#: pimcommon/widgets/renamefiledialog.cpp:182
 #, kde-format
 msgid "This filename \"%1\" already exists."
 msgstr ""
 
-#: pimcommon/widgets/renamefiledialog.cpp:181
+#: pimcommon/widgets/renamefiledialog.cpp:182
 #, kde-format
 msgid "File already exists"
 msgstr ""

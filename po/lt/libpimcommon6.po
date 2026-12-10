@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: l 10n\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:49+0000\n"
+"POT-Creation-Date: 2026-12-09 18:56+0000\n"
 "PO-Revision-Date: 2025-12-20 20:26+0200\n"
 "Last-Translator: Mindaugas Baranauskas <opensuse.lietuviu.kalba@gmail.com>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
@@ -44,12 +44,6 @@ msgstr ""
 #, kde-format
 msgid "Share On..."
 msgstr "Bendrinti..."
-
-#: pimcommon/shareserviceurl/shareserviceurlmanager.cpp:39
-#, kde-format
-msgctxt "@action:inmenu Share On..."
-msgid "%1"
-msgstr "%1"
 
 #: pimcommon/shareserviceurl/shareserviceurlmanager.cpp:82
 #, kde-format
@@ -301,12 +295,12 @@ msgctxt "@option:check"
 msgid "Appl&y to All"
 msgstr "Taik&yti visiems"
 
-#: pimcommon/widgets/renamefiledialog.cpp:181
+#: pimcommon/widgets/renamefiledialog.cpp:182
 #, kde-format
 msgid "This filename \"%1\" already exists."
 msgstr "Failo pavadinimas „%1“ jau yra."
 
-#: pimcommon/widgets/renamefiledialog.cpp:181
+#: pimcommon/widgets/renamefiledialog.cpp:182
 #, kde-format
 msgid "File already exists"
 msgstr "Failas jau yra"
@@ -1183,6 +1177,10 @@ msgstr "Ištekliaus sąranka baigta."
 #, kde-format
 msgid "Failed to create resource instance: %1"
 msgstr "Nepavyko sukurti ištekliaus egzemplioriaus : %1"
+
+#~ msgctxt "@action:inmenu Share On..."
+#~ msgid "%1"
+#~ msgstr "%1"
 
 #~ msgid "Pocket"
 #~ msgstr "„Pocket“"

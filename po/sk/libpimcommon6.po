@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libpimcommon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:49+0000\n"
+"POT-Creation-Date: 2026-12-09 18:56+0000\n"
 "PO-Revision-Date: 2023-03-12 11:50+0100\n"
 "Last-Translator: Roman Paholik <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-sk@linux.sk>\n"
@@ -38,12 +38,6 @@ msgstr ""
 #, kde-format
 msgid "Share On..."
 msgstr "Zdieľať na..."
-
-#: pimcommon/shareserviceurl/shareserviceurlmanager.cpp:39
-#, kde-format
-msgctxt "@action:inmenu Share On..."
-msgid "%1"
-msgstr "%1"
 
 #: pimcommon/shareserviceurl/shareserviceurlmanager.cpp:82
 #, kde-format
@@ -295,12 +289,12 @@ msgctxt "@option:check"
 msgid "Appl&y to All"
 msgstr "Použiť na všetk&y"
 
-#: pimcommon/widgets/renamefiledialog.cpp:181
+#: pimcommon/widgets/renamefiledialog.cpp:182
 #, kde-format
 msgid "This filename \"%1\" already exists."
 msgstr "Tento názov súboru \"%1\" už existuje."
 
-#: pimcommon/widgets/renamefiledialog.cpp:181
+#: pimcommon/widgets/renamefiledialog.cpp:182
 #, kde-format
 msgid "File already exists"
 msgstr "Súbor už existuje"
@@ -1171,6 +1165,10 @@ msgstr "Nastavenie zdroja dokončené."
 #, kde-format
 msgid "Failed to create resource instance: %1"
 msgstr "Zlyhalo vytvorenie inštancie zdroja: %1"
+
+#~ msgctxt "@action:inmenu Share On..."
+#~ msgid "%1"
+#~ msgstr "%1"
 
 #~ msgid "Pocket"
 #~ msgstr "Pocket"

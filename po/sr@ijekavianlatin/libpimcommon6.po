@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libpimcommon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-05 18:49+0000\n"
+"POT-Creation-Date: 2026-12-09 18:56+0000\n"
 "PO-Revision-Date: 2017-12-03 22:53+0100\n"
 "Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -37,12 +37,6 @@ msgstr ""
 #, kde-format
 msgid "Share On..."
 msgstr "Podeli preko..."
-
-#: pimcommon/shareserviceurl/shareserviceurlmanager.cpp:39
-#, kde-format
-msgctxt "@action:inmenu Share On..."
-msgid "%1"
-msgstr "%1|/|$[gen %1]"
 
 #: pimcommon/shareserviceurl/shareserviceurlmanager.cpp:82
 #, kde-format
@@ -321,12 +315,12 @@ msgctxt "@option:check"
 msgid "Appl&y to All"
 msgstr "Primeni na &sve"
 
-#: pimcommon/widgets/renamefiledialog.cpp:181
+#: pimcommon/widgets/renamefiledialog.cpp:182
 #, kde-format
 msgid "This filename \"%1\" already exists."
 msgstr "Ime fajla „%1“ već postoji."
 
-#: pimcommon/widgets/renamefiledialog.cpp:181
+#: pimcommon/widgets/renamefiledialog.cpp:182
 #, kde-format
 msgid "File already exists"
 msgstr "Fajl već postoji"
@@ -1247,6 +1241,10 @@ msgstr "Postavljanje resursa završeno."
 #, kde-format
 msgid "Failed to create resource instance: %1"
 msgstr "Ne mogu da napravim primerak resursa: %1"
+
+#~ msgctxt "@action:inmenu Share On..."
+#~ msgid "%1"
+#~ msgstr "%1|/|$[gen %1]"
 
 #~ msgid "Pocket"
 #~ msgstr "Pocket"
