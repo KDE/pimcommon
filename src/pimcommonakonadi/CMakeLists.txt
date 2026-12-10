@@ -154,7 +154,6 @@ target_link_libraries(
         KF6::I18n
         KF6::Codecs
         KF6::XmlGui
-        KF6::KIOWidgets
         KF6::KCMUtils
         KPim6::LdapCore
         KF6::ColorScheme

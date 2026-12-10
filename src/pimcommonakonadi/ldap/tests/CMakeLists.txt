@@ -6,7 +6,6 @@ target_link_libraries(
     ldapsearchdialog_gui
     KPim6::PimCommonAkonadi
     KF6::I18n
-    KF6::CoreAddons
     Qt::Widgets
     KF6::Contacts
 )
