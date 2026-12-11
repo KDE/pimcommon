@@ -13,7 +13,7 @@ Q_GLOBAL_STATIC(NetworkManager, s_pNetworkManagerSelf)
 NetworkManager::NetworkManager(QObject *parent)
     : QObject(parent)
 {
-    bool isBackendLoaded = QNetworkInformation::loadBackendByFeatures(QNetworkInformation::Feature::Reachability);
+    const bool isBackendLoaded = QNetworkInformation::loadBackendByFeatures(QNetworkInformation::Feature::Reachability);
     if (isBackendLoaded) {
         connect(QNetworkInformation::instance(), &QNetworkInformation::reachabilityChanged, this, &NetworkManager::refreshStatus);
         connect(QNetworkInformation::instance(), &QNetworkInformation::isBehindCaptivePortalChanged, this, &NetworkManager::refreshStatus);
