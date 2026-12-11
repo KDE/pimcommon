@@ -65,6 +65,7 @@ private:
  */
 class PIMCOMMON_EXPORT CustomLogWidget : public QListWidget
 {
+    Q_OBJECT
 public:
     /*!
      * Constructs a CustomLogWidget.
