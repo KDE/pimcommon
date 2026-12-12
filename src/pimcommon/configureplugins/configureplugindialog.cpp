@@ -19,7 +19,7 @@ using namespace Qt::Literals::StringLiterals;
 using namespace PimCommon;
 namespace
 {
-const char myConfigurePluginDialogGroupName[] = "ConfigurePluginDialog";
+constexpr auto myConfigurePluginDialogGroupName = "ConfigurePluginDialog"_L1;
 }
 
 ConfigurePluginDialog::ConfigurePluginDialog(QWidget *parent)
@@ -89,7 +89,7 @@ void ConfigurePluginDialog::slotAccepted()
 void ConfigurePluginDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myConfigurePluginDialogGroupName), 600, 400);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myConfigurePluginDialogGroupName, 600, 400);
 }
 
 void ConfigurePluginDialog::saveConfig()

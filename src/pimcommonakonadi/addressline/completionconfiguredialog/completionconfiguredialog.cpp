@@ -28,7 +28,7 @@ using namespace Qt::Literals::StringLiterals;
 using namespace PimCommon;
 namespace
 {
-const char myCompletionConfigureDialogGroupName[] = "CompletionConfigureDialog";
+constexpr auto myCompletionConfigureDialogGroupName = "CompletionConfigureDialog"_L1;
 }
 class PimCommon::CompletionConfigureDialogPrivate
 {
@@ -86,12 +86,12 @@ CompletionConfigureDialog::~CompletionConfigureDialog()
 void CompletionConfigureDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myCompletionConfigureDialogGroupName), 600, 400);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myCompletionConfigureDialogGroupName, 600, 400);
 }
 
 void CompletionConfigureDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myCompletionConfigureDialogGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myCompletionConfigureDialogGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 }
 

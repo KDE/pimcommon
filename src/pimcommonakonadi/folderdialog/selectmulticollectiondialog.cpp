@@ -16,6 +16,7 @@
 #include <QVBoxLayout>
 #include <QWindow>
 #include <TextAddonsWidgets/LoadDialogSizeUtils>
+using namespace Qt::Literals::StringLiterals;
 
 using namespace PimCommon;
 
@@ -29,7 +30,7 @@ public:
 
 namespace
 {
-const char myConfigSelectMultiCollectionDialog[] = "SelectMultiCollectionDialog";
+constexpr auto myConfigSelectMultiCollectionDialog = "SelectMultiCollectionDialog"_L1;
 }
 
 SelectMultiCollectionDialog::SelectMultiCollectionDialog(const QString &mimetype, const QList<Akonadi::Collection::Id> &selectedCollection, QWidget *parent)
@@ -70,14 +71,14 @@ void SelectMultiCollectionDialog::initialize(const QString &mimetype, const QLis
 
 void SelectMultiCollectionDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myConfigSelectMultiCollectionDialog));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myConfigSelectMultiCollectionDialog);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 }
 
 void SelectMultiCollectionDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myConfigSelectMultiCollectionDialog), 800, 600);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myConfigSelectMultiCollectionDialog, 800, 600);
 }
 
 QList<Akonadi::Collection> SelectMultiCollectionDialog::selectedCollection() const

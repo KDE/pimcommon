@@ -22,11 +22,12 @@
 #include <QPushButton>
 #include <QVBoxLayout>
 #include <QWindow>
+using namespace Qt::Literals::StringLiterals;
 
 using namespace PimCommon;
 namespace
 {
-const char myTemplateEditDialogConfigGroupName[] = "TemplateEditDialog";
+constexpr auto myTemplateEditDialogConfigGroupName = "TemplateEditDialog"_L1;
 }
 TemplateEditDialog::TemplateEditDialog(QWidget *parent, bool defaultTemplate)
     : QDialog(parent)
@@ -89,12 +90,12 @@ TemplateEditDialog::~TemplateEditDialog()
 void TemplateEditDialog::readConfig()
 {
     create(); // ensure a window is created
-    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, QLatin1StringView(myTemplateEditDialogConfigGroupName), 300, 200);
+    TextAddonsWidgets::LoadDialogSizeUtils::loadDialogSizeScaled(this, myTemplateEditDialogConfigGroupName, 300, 200);
 }
 
 void TemplateEditDialog::writeConfig()
 {
-    KConfigGroup group(KSharedConfig::openStateConfig(), QLatin1StringView(myTemplateEditDialogConfigGroupName));
+    KConfigGroup group(KSharedConfig::openStateConfig(), myTemplateEditDialogConfigGroupName);
     KWindowConfig::saveWindowSize(windowHandle(), group);
 }
 
