@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 18:56+0000\n"
+"POT-Creation-Date: 2026-12-12 12:23+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -69,19 +69,19 @@ msgstr "Evernote"
 msgid "LiveJournal"
 msgstr "LiveJournal"
 
-#: pimcommon/templatewidgets/templateeditdialog.cpp:36
+#: pimcommon/templatewidgets/templateeditdialog.cpp:37
 #, kde-format
 msgctxt "@title:window"
 msgid "Default template"
 msgstr "默认模板"
 
-#: pimcommon/templatewidgets/templateeditdialog.cpp:36
+#: pimcommon/templatewidgets/templateeditdialog.cpp:37
 #, kde-format
 msgctxt "@title:window"
 msgid "Template"
 msgstr "模板"
 
-#: pimcommon/templatewidgets/templateeditdialog.cpp:59
+#: pimcommon/templatewidgets/templateeditdialog.cpp:60
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Name:"
@@ -838,7 +838,7 @@ msgctxt "@info:placeholder"
 msgid "Search..."
 msgstr "搜索..."
 
-#: pimcommonakonadi/folderdialog/selectmulticollectiondialog.cpp:56
+#: pimcommonakonadi/folderdialog/selectmulticollectiondialog.cpp:57
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Multiple Folders"
@@ -1148,7 +1148,3 @@ msgstr "资源设置完成。"
 #, kde-format
 msgid "Failed to create resource instance: %1"
 msgstr "创建资源实例失败：%1"
-
-#~ msgctxt "@action:inmenu Share On..."
-#~ msgid "%1"
-#~ msgstr "%1"

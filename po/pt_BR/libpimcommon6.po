@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libpimcommon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 18:56+0000\n"
+"POT-Creation-Date: 2026-12-12 12:23+0000\n"
 "PO-Revision-Date: 2025-12-18 06:33-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -75,19 +75,19 @@ msgstr "Evernote"
 msgid "LiveJournal"
 msgstr "LiveJournal"
 
-#: pimcommon/templatewidgets/templateeditdialog.cpp:36
+#: pimcommon/templatewidgets/templateeditdialog.cpp:37
 #, kde-format
 msgctxt "@title:window"
 msgid "Default template"
 msgstr "Modelo padrão"
 
-#: pimcommon/templatewidgets/templateeditdialog.cpp:36
+#: pimcommon/templatewidgets/templateeditdialog.cpp:37
 #, kde-format
 msgctxt "@title:window"
 msgid "Template"
 msgstr "Modelo"
 
-#: pimcommon/templatewidgets/templateeditdialog.cpp:59
+#: pimcommon/templatewidgets/templateeditdialog.cpp:60
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Name:"
@@ -860,7 +860,7 @@ msgctxt "@info:placeholder"
 msgid "Search..."
 msgstr "Pesquisar..."
 
-#: pimcommonakonadi/folderdialog/selectmulticollectiondialog.cpp:56
+#: pimcommonakonadi/folderdialog/selectmulticollectiondialog.cpp:57
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Multiple Folders"

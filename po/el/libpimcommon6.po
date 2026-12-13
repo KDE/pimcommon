@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libpimcommon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 18:56+0000\n"
+"POT-Creation-Date: 2026-12-12 12:23+0000\n"
 "PO-Revision-Date: 2014-03-26 20:21+0200\n"
 "Last-Translator: Dimitris Kardarakos <dimkard@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -71,19 +71,19 @@ msgstr ""
 msgid "LiveJournal"
 msgstr ""
 
-#: pimcommon/templatewidgets/templateeditdialog.cpp:36
+#: pimcommon/templatewidgets/templateeditdialog.cpp:37
 #, kde-format
 msgctxt "@title:window"
 msgid "Default template"
 msgstr "Προκαθορισμένο πρότυπο"
 
-#: pimcommon/templatewidgets/templateeditdialog.cpp:36
+#: pimcommon/templatewidgets/templateeditdialog.cpp:37
 #, kde-format
 msgctxt "@title:window"
 msgid "Template"
 msgstr "Πρότυπο"
 
-#: pimcommon/templatewidgets/templateeditdialog.cpp:59
+#: pimcommon/templatewidgets/templateeditdialog.cpp:60
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Name:"
@@ -869,7 +869,7 @@ msgctxt "@info:placeholder"
 msgid "Search..."
 msgstr "Αναζήτηση..."
 
-#: pimcommonakonadi/folderdialog/selectmulticollectiondialog.cpp:56
+#: pimcommonakonadi/folderdialog/selectmulticollectiondialog.cpp:57
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Multiple Folders"

@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: l 10n\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 18:56+0000\n"
+"POT-Creation-Date: 2026-12-12 12:23+0000\n"
 "PO-Revision-Date: 2025-12-20 20:26+0200\n"
 "Last-Translator: Mindaugas Baranauskas <opensuse.lietuviu.kalba@gmail.com>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
@@ -75,19 +75,19 @@ msgstr "Evernote"
 msgid "LiveJournal"
 msgstr "„LiveJournal“"
 
-#: pimcommon/templatewidgets/templateeditdialog.cpp:36
+#: pimcommon/templatewidgets/templateeditdialog.cpp:37
 #, kde-format
 msgctxt "@title:window"
 msgid "Default template"
 msgstr "Numatytasis šablonas"
 
-#: pimcommon/templatewidgets/templateeditdialog.cpp:36
+#: pimcommon/templatewidgets/templateeditdialog.cpp:37
 #, kde-format
 msgctxt "@title:window"
 msgid "Template"
 msgstr "Šablonas"
 
-#: pimcommon/templatewidgets/templateeditdialog.cpp:59
+#: pimcommon/templatewidgets/templateeditdialog.cpp:60
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Name:"
@@ -867,7 +867,7 @@ msgctxt "@info:placeholder"
 msgid "Search..."
 msgstr "Ieškoti..."
 
-#: pimcommonakonadi/folderdialog/selectmulticollectiondialog.cpp:56
+#: pimcommonakonadi/folderdialog/selectmulticollectiondialog.cpp:57
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Multiple Folders"

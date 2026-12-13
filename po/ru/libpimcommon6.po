@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 18:56+0000\n"
+"POT-Creation-Date: 2026-12-12 12:23+0000\n"
 "PO-Revision-Date: 2025-12-23 18:43+0300\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -85,19 +85,19 @@ msgstr "Evernote"
 msgid "LiveJournal"
 msgstr "Живом Журнале"
 
-#: pimcommon/templatewidgets/templateeditdialog.cpp:36
+#: pimcommon/templatewidgets/templateeditdialog.cpp:37
 #, kde-format
 msgctxt "@title:window"
 msgid "Default template"
 msgstr "Шаблон по умолчанию"
 
-#: pimcommon/templatewidgets/templateeditdialog.cpp:36
+#: pimcommon/templatewidgets/templateeditdialog.cpp:37
 #, kde-format
 msgctxt "@title:window"
 msgid "Template"
 msgstr "Шаблон"
 
-#: pimcommon/templatewidgets/templateeditdialog.cpp:59
+#: pimcommon/templatewidgets/templateeditdialog.cpp:60
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Name:"
@@ -878,7 +878,7 @@ msgid "Search..."
 msgstr "Поиск…"
 
 # BUGME: are you sure you are talking about "folders" (like mail folders in KMail) or this should be called "collections" (any Akonadi collection: mail folder, birthdays, Korganizer events + todos + etc, other stuff)? --aspotashev
-#: pimcommonakonadi/folderdialog/selectmulticollectiondialog.cpp:56
+#: pimcommonakonadi/folderdialog/selectmulticollectiondialog.cpp:57
 #, kde-format
 msgctxt "@title:window"
 msgid "Select Multiple Folders"
