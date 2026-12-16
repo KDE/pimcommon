@@ -4,7 +4,6 @@
 @PACKAGE_INIT@
 include(CMakeFindDependencyMacro)
 find_dependency(KF6Config "@KF_MIN_VERSION@")
-find_dependency(KF6KIO "@KF_MIN_VERSION@")
 find_dependency(Qt6Widgets "@QT_REQUIRED_VERSION@")
 find_dependency(Qt6DBus "@QT_REQUIRED_VERSION@")
 find_dependency(Qt6Gui "@QT_REQUIRED_VERSION@")

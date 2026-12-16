@@ -144,12 +144,12 @@ target_link_libraries(
         KPim6::AkonadiCore
         KPim6::AkonadiWidgets
         KF6::Contacts
-        KPim6::AkonadiContactWidgets
-        KF6::KIOCore
         KPim6::IMAP
         KPim6::Libkdepim
         KF6::Completion
     PRIVATE
+        KF6::KIOCore
+        KPim6::AkonadiContactWidgets
         KPim6::AkonadiContactCore
         KF6::I18n
         KF6::Codecs

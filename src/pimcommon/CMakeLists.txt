@@ -132,11 +132,11 @@ target_link_libraries(
         Qt::Widgets
         Qt::DBus
         KF6::ConfigCore
-        KF6::KIOCore
         KF6::WidgetsAddons
         KF6::TextCustomEditor
         KF6::TextAddonsWidgets
     PRIVATE
+        KF6::KIOCore
         Qt::Network
         KF6::I18n
         KF6::XmlGui

@@ -64,8 +64,8 @@ target_link_libraries(
     KPim6PimCommonActivities
     PUBLIC
         Qt::Widgets
-        Plasma::Activities
     PRIVATE
+        Plasma::Activities
         KF6::I18n
 )
 
