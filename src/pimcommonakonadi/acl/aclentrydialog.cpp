@@ -113,6 +113,7 @@ AclEntryDialog::AclEntryDialog(QWidget *parent)
     layout->addWidget(groupBox, 1, 0, 1, 3);
 
     label = new QLabel(i18nc("@label:textbox", "<b>Note: </b>Renaming requires write permissions on the parent folder."), page);
+    label->setTextFormat(Qt::RichText);
     layout->addWidget(label, 2, 0, 1, 3);
     layout->setRowStretch(2, 10);
 

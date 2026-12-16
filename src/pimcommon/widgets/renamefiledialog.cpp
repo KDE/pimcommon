@@ -102,6 +102,7 @@ RenameFileDialog::RenameFileDialog(const QUrl &url, bool multiFiles, QWidget *pa
     auto pLayout = new QVBoxLayout(this);
 
     auto label = new QLabel(xi18n("A file named <filename>%1</filename> already exists. Do you want to overwrite it?", url.fileName()), this);
+    label->setTextFormat(Qt::RichText);
     pLayout->addWidget(label);
 
     auto renameLayout = new QHBoxLayout();

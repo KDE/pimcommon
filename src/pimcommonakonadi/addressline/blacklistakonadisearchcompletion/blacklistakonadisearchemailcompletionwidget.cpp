@@ -75,6 +75,7 @@ BlackListAkonadiSearchEmailCompletionWidget::BlackListAkonadiSearchEmailCompleti
     auto selectElementLayout = new QHBoxLayout;
     searchLineLayout->addLayout(selectElementLayout);
 
+    mMoreResult->setTextFormat(Qt::RichText);
     mMoreResult->setObjectName("moreresultlabel"_L1);
     selectElementLayout->addWidget(mMoreResult);
 
