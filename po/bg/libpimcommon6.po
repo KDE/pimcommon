@@ -1165,7 +1165,3 @@ msgstr "Настройката на ресурса завърши."
 #, kde-format
 msgid "Failed to create resource instance: %1"
 msgstr "Неуспешно създаване на инстанция на ресурс: %1"
-
-#~ msgctxt "@action:inmenu Share On..."
-#~ msgid "%1"
-#~ msgstr "%1"
