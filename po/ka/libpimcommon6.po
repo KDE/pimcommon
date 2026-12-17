@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pimcommon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 12:23+0000\n"
+"POT-Creation-Date: 2026-12-16 06:59+0000\n"
 "PO-Revision-Date: 2025-12-18 04:24+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -270,36 +270,36 @@ msgstr ""
 "ფაილი სახელით <filename>%1</filename> უკვე არსებობს. გნებავთ, თავზე "
 "გადავაწერო?"
 
-#: pimcommon/widgets/renamefiledialog.cpp:114
+#: pimcommon/widgets/renamefiledialog.cpp:115
 #, kde-format
 msgctxt "@action:button"
 msgid "Suggest New &Name"
 msgstr "ა&ხალი სახელის შეთავაზება"
 
-#: pimcommon/widgets/renamefiledialog.cpp:122
+#: pimcommon/widgets/renamefiledialog.cpp:123
 #, kde-format
 msgctxt "@action:button"
 msgid "&Ignore"
 msgstr "&გამოტოვება"
 
-#: pimcommon/widgets/renamefiledialog.cpp:125
+#: pimcommon/widgets/renamefiledialog.cpp:126
 #, kde-format
 msgctxt "@action:button"
 msgid "&Rename"
 msgstr "&სახელის გადარქმევა"
 
-#: pimcommon/widgets/renamefiledialog.cpp:135
+#: pimcommon/widgets/renamefiledialog.cpp:136
 #, kde-format
 msgctxt "@option:check"
 msgid "Appl&y to All"
 msgstr "ყველაზე &გადატარება"
 
-#: pimcommon/widgets/renamefiledialog.cpp:182
+#: pimcommon/widgets/renamefiledialog.cpp:183
 #, kde-format
 msgid "This filename \"%1\" already exists."
 msgstr "ეს ფაილის სახელი (%1) უკვე არსებობს."
 
-#: pimcommon/widgets/renamefiledialog.cpp:182
+#: pimcommon/widgets/renamefiledialog.cpp:183
 #, kde-format
 msgid "File already exists"
 msgstr "ფაილი უკვე არსებობს"
@@ -572,46 +572,46 @@ msgctxt "@info:placeholder"
 msgid "Research is done from 3 characters"
 msgstr "კვლევა 3 სიმბოლოდან ხდება"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:96
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:97
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Exclude domain names:"
 msgstr "გამოსარიცხი დომენის სახელები:"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:104
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:105
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Separate domain with '%1'"
 msgstr "დომების განცალკევება %1-სთან"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:110
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:111
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Exclude email with Regular Expression:"
 msgstr "ელფოსტის გამორიცხვა რეგულარული გამოსახულებით:"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:118
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:119
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Separate regular expression with '%1'"
 msgstr "რეგულარული გამოსახულებების '%1'-ით გაყოფა"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:130
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:131
 #, kde-format
 msgid "Select"
 msgstr "აირჩიეთ"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:132
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:133
 #, kde-format
 msgid "Unselect"
 msgstr "მონიშვნის მოხსნა"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:289
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:290
 #, kde-format
 msgid "No email found."
 msgstr "ელფოსტა ვერ მოიძებნა."
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:291
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:292
 #, kde-format
 msgid "1 email found"
 msgid_plural "%1 emails found"

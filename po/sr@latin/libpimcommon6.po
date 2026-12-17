@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libpimcommon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 12:23+0000\n"
+"POT-Creation-Date: 2026-12-16 06:59+0000\n"
 "PO-Revision-Date: 2017-12-03 22:53+0100\n"
 "Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -287,40 +287,40 @@ msgstr ""
 "Fajl po imenu <filename>%1</filename> već postoji. Želite li da ga "
 "prebrišete?"
 
-#: pimcommon/widgets/renamefiledialog.cpp:114
+#: pimcommon/widgets/renamefiledialog.cpp:115
 #, fuzzy, kde-format
 #| msgid "Suggest New &Name"
 msgctxt "@action:button"
 msgid "Suggest New &Name"
 msgstr "Predloži &novo ime"
 
-#: pimcommon/widgets/renamefiledialog.cpp:122
+#: pimcommon/widgets/renamefiledialog.cpp:123
 #, fuzzy, kde-format
 #| msgid "&Ignore"
 msgctxt "@action:button"
 msgid "&Ignore"
 msgstr "I&gnoriši"
 
-#: pimcommon/widgets/renamefiledialog.cpp:125
+#: pimcommon/widgets/renamefiledialog.cpp:126
 #, fuzzy, kde-format
 #| msgid "&Rename"
 msgctxt "@action:button"
 msgid "&Rename"
 msgstr "Pre&imenuj"
 
-#: pimcommon/widgets/renamefiledialog.cpp:135
+#: pimcommon/widgets/renamefiledialog.cpp:136
 #, fuzzy, kde-format
 #| msgid "Appl&y to All"
 msgctxt "@option:check"
 msgid "Appl&y to All"
 msgstr "Primeni na &sve"
 
-#: pimcommon/widgets/renamefiledialog.cpp:182
+#: pimcommon/widgets/renamefiledialog.cpp:183
 #, kde-format
 msgid "This filename \"%1\" already exists."
 msgstr "Ime fajla „%1“ već postoji."
 
-#: pimcommon/widgets/renamefiledialog.cpp:182
+#: pimcommon/widgets/renamefiledialog.cpp:183
 #, kde-format
 msgid "File already exists"
 msgstr "Fajl već postoji"
@@ -611,50 +611,50 @@ msgctxt "@info:placeholder"
 msgid "Research is done from 3 characters"
 msgstr ""
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:96
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:97
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Exclude domain names:"
 msgstr ""
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:104
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:105
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Separate domain with '%1'"
 msgstr ""
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:110
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:111
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Exclude email with Regular Expression:"
 msgstr ""
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:118
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:119
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Separate regular expression with '%1'"
 msgstr ""
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:130
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:131
 #, fuzzy, kde-format
 #| msgctxt "select an email address"
 #| msgid "Se&lect..."
 msgid "Select"
 msgstr "&Izaberi..."
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:132
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:133
 #, fuzzy, kde-format
 #| msgctxt "select an email address"
 #| msgid "Se&lect..."
 msgid "Unselect"
 msgstr "&Izaberi..."
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:289
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:290
 #, kde-format
 msgid "No email found."
 msgstr ""
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:291
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:292
 #, kde-format
 msgid "1 email found"
 msgid_plural "%1 emails found"
