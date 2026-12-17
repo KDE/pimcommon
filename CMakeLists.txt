@@ -100,7 +100,6 @@ include(ECMCheckOutboundLicense)
 
 option(ENABLE_PCH "Enable Precompiled Headers support" ON)
 
-set(PIMCOMMON_LIB_VERSION ${PIM_VERSION})
 set(LIBKDEPIM_LIB_VERSION "6.9.40")
 set(KTEXTADDONS_MIN_VERSION "2.3.0")
 set(KIMAP_LIB_VERSION "6.9.40")
