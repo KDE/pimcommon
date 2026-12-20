@@ -167,3 +167,5 @@ void AddresseeLineEditLdap::stopLDAPLookup()
         setAddressLineEdit(nullptr);
     }
 }
+
+#include "moc_addresseelineeditldap.cpp"

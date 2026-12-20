@@ -17,3 +17,5 @@ void AddresseeLineUtilTest::shouldHaveDefaultValues()
 {
     QCOMPARE(PimCommon::AddresseeLineUtil::excludeEmailsRegularExpression(), QStringList({u"no.?reply.*@"_s, u"@noreply"_s}));
 }
+
+#include "moc_addresseelineutiltest.cpp"
