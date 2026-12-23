@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the pimcommon package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: pimcommon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 06:59+0000\n"
-"PO-Revision-Date: 2025-02-28 15:06+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -39,7 +40,7 @@ msgstr ""
 #: pimcommon/shareserviceurl/shareserviceurlmanager.cpp:36
 #, kde-format
 msgid "Share On..."
-msgstr "Kopīgot caur..."
+msgstr "Kopīgot vietnē..."
 
 #: pimcommon/shareserviceurl/shareserviceurlmanager.cpp:82
 #, kde-format
@@ -54,7 +55,7 @@ msgstr "Twitter"
 #: pimcommon/shareserviceurl/shareserviceurlmanager.cpp:88
 #, kde-format
 msgid "Mail"
-msgstr "Pastu"
+msgstr "Pasts"
 
 #: pimcommon/shareserviceurl/shareserviceurlmanager.cpp:91
 #, kde-format
@@ -128,7 +129,7 @@ msgstr "Rādīt..."
 #: pimcommon/templatewidgets/templatelistwidget.cpp:182
 #, kde-format
 msgid "Modify..."
-msgstr "Izmainīt..."
+msgstr "Mainīt..."
 
 #: pimcommon/templatewidgets/templatelistwidget.cpp:185
 #, kde-format
@@ -172,7 +173,7 @@ msgid ""
 "\"%2\" is the detailed error description."
 msgstr ""
 "Neizdevās rakstīt datni „%1“:\n"
-"„%2“ ir sīkāks kļūda apraksts."
+"„%2“ ir sīkāks kļūdas apraksts."
 
 #: pimcommon/util/pimutil.cpp:54
 #, kde-format
@@ -201,8 +202,8 @@ msgid ""
 "<qt><p>This setting has been fixed by your administrator.</p><p>If you think "
 "this is an error, please contact him.</p></qt>"
 msgstr ""
-"<qt><p>Šo iestatījumu ir labojis administrators.</p><p>Ja domājat, ka tas ir "
-"kļūda, sazinieties ar viņu.</p></qt>"
+"<qt><p>Šo iestatījumu ir fiksējis administrators.</p><p>Ja domājat, ka tā ir "
+"kļūda, sazinieties ar administratoru.</p></qt>"
 
 #: pimcommon/widgets/kactionmenuchangecase.cpp:27
 #, kde-format
@@ -231,7 +232,7 @@ msgstr "Mazie burti"
 #, kde-format
 msgctxt "@action"
 msgid "Reverse Case"
-msgstr "Apgriezt"
+msgstr "Apgriezt reģistru"
 
 #: pimcommon/widgets/lineeditwithcompleterng.cpp:45
 #, kde-format
@@ -251,7 +252,7 @@ msgstr "Datne ir kopīgota."
 #: pimcommon/widgets/purposemenuwidget.cpp:65
 #, kde-format
 msgid "<qt>You can find the new request at:<br /><a href='%1'>%1</a> </qt>"
-msgstr "<qt>Varat atrast jaunu pieprasījumu te:<br /><a href='%1'>%1</a> </qt>"
+msgstr "<qt>Jauno pieprasījumu varat atrast te:<br /><a href='%1'>%1</a> </qt>"
 
 #: pimcommon/widgets/renamefiledialog.cpp:101
 #, kde-format
@@ -290,7 +291,7 @@ msgstr "&Pārdēvēt"
 #, kde-format
 msgctxt "@option:check"
 msgid "Appl&y to All"
-msgstr "&Pielietot visam"
+msgstr "&Lietot visiem"
 
 #: pimcommon/widgets/renamefiledialog.cpp:183
 #, kde-format
@@ -366,9 +367,9 @@ msgid ""
 "a simple user name or the full email address of the user; the login for your "
 "own account on the server will tell you which one it is."
 msgstr ""
-"Lietotāja identifikators ir IMAP servera lietotājvārds. Tas var būt "
-"vienkāršs vārds vai lietotāja pilna e-pasta adrese. Ierakstīšanās vārds jūsu "
-"paša kontā serverī parādīs, kas tas ir."
+"Lietotāja identifikators ir lietotāja pieteikšanās vārds IMAP serverī. Tas "
+"var būt vienkāršs lietotājvārds vai lietotāja pilna e-pasta adrese — kurš no "
+"tiem, to parādīs jūsu konta pieteikšanās vārds serverī."
 
 #: pimcommonakonadi/acl/aclentrydialog.cpp:96
 #, kde-format
@@ -386,8 +387,7 @@ msgstr "Atļaujas"
 msgctxt "@label:textbox"
 msgid "<b>Note: </b>Renaming requires write permissions on the parent folder."
 msgstr ""
-"<b>Ievērībai: </b>pārdēvēšanai ir nepieciešamas hierarhiski augstākas mapes "
-"rakstīšanas atļaujas"
+"<b>Piezīme: </b>pārdēvēšanai ir nepieciešamas rakstīšanas atļaujas vecākmapē."
 
 #: pimcommonakonadi/acl/acllistview.cpp:50
 #, kde-format
@@ -430,25 +430,25 @@ msgid ""
 "Do you really want to remove your own permissions for this folder? You will "
 "not be able to access it afterwards."
 msgstr ""
-"Vai vēlaties noņemt savas atļaujas šai mapei? Ja turpināsit, zaudēsit "
-"piekļuvi tai."
+"Vai tiešām vēlaties noņemt savas atļaujas šai mapei? Pēc tam jums vairs "
+"nebūs piekļuves tai."
 
 #: pimcommonakonadi/acl/aclmanager.cpp:287
 #, kde-format
 msgid "Do you really want to remove these permissions for this folder?"
-msgstr "Vai vēlaties noņemt atļaujas šai mapei?"
+msgstr "Vai tiešām vēlaties noņemt šīs atļaujas šai mapei?"
 
 #: pimcommonakonadi/acl/aclmodifyjob.cpp:233
 #, kde-format
 msgid ""
 "Do you really want to apply the folder's permissions to these subfolders?"
-msgstr "Vai tiešām vēlaties apstiprināt mapju atļaujas šīm apakšmapēm?"
+msgstr "Vai tiešām vēlaties lietot mapes atļaujas šīm apakšmapēm?"
 
 #: pimcommonakonadi/acl/aclmodifyjob.cpp:235
 #, kde-format
 msgctxt "@title:window"
 msgid "Apply Permissions"
-msgstr "Pielietot atļaujas"
+msgstr "Lietot atļaujas"
 
 #: pimcommonakonadi/acl/aclutils.cpp:19
 msgctxt "Permissions"
@@ -484,13 +484,13 @@ msgstr "Pielāgotas atļaujas (%1)"
 #, kde-format
 msgctxt "@title:tab Access Control settings page."
 msgid "Access Control"
-msgstr "Pieejas kontrole"
+msgstr "Piekļuves kontrole"
 
 #: pimcommonakonadi/acl/collectionaclwidget.cpp:72
 #, kde-format
 msgctxt "@option:check"
 msgid "Apply permissions on all &subfolders."
-msgstr "Pielietot atļaujas visām &apakšmapēm."
+msgstr "Lietot atļaujas visām &apakšmapēm."
 
 #: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:328
 #, kde-format
@@ -537,7 +537,7 @@ msgstr "Nesenās adreses"
 #: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:702
 #, kde-format
 msgid "Add to Blacklist"
-msgstr ""
+msgstr "Pievienot melnajam sarakstam"
 
 #: pimcommonakonadi/addressline/addresslineedit/addresseelineedit_p.cpp:115
 #: pimcommonakonadi/addressline/addresslineedit/addresseelineedit_p.cpp:744
@@ -568,7 +568,7 @@ msgstr "<qt><a href=\"more_result\">Vairāk rezultātu...</a></qt>"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Research is done from 3 characters"
-msgstr "Atkārtota meklēšana notiek no trim rakstzīmēm"
+msgstr "Meklēšana sākas no trim rakstzīmēm"
 
 #: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailcompletionwidget.cpp:97
 #, kde-format
@@ -627,7 +627,7 @@ msgstr "Nekas nav atrasts"
 msgid ""
 "The list was changed. Do you want to save before to make another search ?"
 msgstr ""
-"Saraksts ir mainīts. Vai vēlaties to saglabāt pirms veicat nākamo meklēšanu?"
+"Saraksts ir mainīts. Vai vēlaties to saglabāt pirms nākamās meklēšanas?"
 
 #: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemailwarning.cpp:25
 #, kde-format
@@ -715,9 +715,9 @@ msgstr[2] "Noņemt e-pastus"
 #, kde-format
 msgid "Do you want to remove this email address?"
 msgid_plural "Do you want to remove %1 email addresses?"
-msgstr[0] "Vai vēlaties noņemt šo %1 e-pasta adresi?"
-msgstr[1] "Vai vēlaties noņemt šīs %1 e-pasta adreses?"
-msgstr[2] "Vai vēlaties noņemt šīs %1 e-pasta adreses?"
+msgstr[0] "Vai vēlaties noņemt %1 e-pasta adresi?"
+msgstr[1] "Vai vēlaties noņemt %1 e-pasta adreses?"
+msgstr[2] "Vai vēlaties noņemt %1 e-pasta adrešu?"
 
 #: pimcommonakonadi/collectionpage/collectiontypeutil.cpp:37
 #: pimcommonakonadi/collectionpage/collectiontypeutil.cpp:142
@@ -765,7 +765,7 @@ msgstr "Uzdevumi"
 #, kde-format
 msgctxt "type of folder content"
 msgid "Journal"
-msgstr "Žurnāls"
+msgstr "Dienasgrāmata"
 
 #: pimcommonakonadi/collectionpage/collectiontypeutil.cpp:49
 #: pimcommonakonadi/collectionpage/collectiontypeutil.cpp:160
@@ -833,26 +833,23 @@ msgid ""
 "A company-wide folder with optional events in it would use \"Nobody\" since "
 "it is not known who will go to those events."
 msgstr ""
-"Šis iestatījuma nosaka, kuri lietotāji, kas dalās ar šo mapi, saņems "
-"„aizņemts“ periodus savos aizņemtības sarakstus un redzēs paziņojumus par "
-"notikumiem vai uzdevumiem šajā mapē. Šis iestatījums attiecas tikai uz "
-"kalendāra un uzdevumu mapi (uzdevumu gadījumā šis iestatījums tiek izmantots "
-"tikai paziņojumiem.)\n"
+"Šis iestatījums nosaka, kuri no lietotājiem, kas kopīgi lieto šo mapi, "
+"saņems „aizņemts“ periodus savos aizņemtības sarakstos un redzēs signālus "
+"par šīs mapes notikumiem vai uzdevumiem. Iestatījums attiecas tikai uz "
+"kalendāra un uzdevumu mapēm (uzdevumiem to izmanto tikai signāliem).\n"
 "\n"
-"Piemēri, kā to lietot: ja priekšnieks kopīgo mapi ar savu sekretāri, tad "
-"tikai priekšniekam jātiek atzīmētam kā aizņemtam uz sapulci, tāpēc viņam ir "
-"jāatlasa „Administratori“, jo sekretārei nav administratores tiesību šajā "
-"mapē.\n"
-"No otras puses — ja darba grupa kopīgi izmanto kalendāru grupas sapulcēm, "
-"visiem mapes lietotājiem šādas sapulces gadījumā jābūt atzīmētiem kā "
-"aizņemtiem.\n"
-"Ja šādu mapi izmanto viss uzņēmums kopīgi, tad notikumam izmantotu "
-"„Neviens“, jo nav zināms, kas ieradīsies un kas neieradīsies uz šādu sapulci."
+"Piemēri: ja priekšnieks kopīgo mapi ar savu sekretāri, tikai priekšniekam "
+"jābūt atzīmētam kā aizņemtam savās sapulcēs, tāpēc jāatlasa "
+"„Administratori“, jo sekretārei nav administratora tiesību šajā mapē.\n"
+"Savukārt, ja darba grupa kopīgi izmanto kalendāru grupas sapulcēm, visiem "
+"mapes lasītājiem sapulču laikā jābūt atzīmētiem kā aizņemtiem.\n"
+"Visa uzņēmuma mapei ar neobligātiem notikumiem būtu jāizmanto „Neviens“, jo "
+"nav zināms, kas uz šiem notikumiem ieradīsies."
 
 #: pimcommonakonadi/collectionpage/incidencesforwidget.cpp:43
 #, kde-format
 msgid "Generate free/&busy and activate alarms for:"
-msgstr "Ģenerēt &aizņemtību un aktivizēt paziņojumus priekš:"
+msgstr "Ģenerēt &aizņemtību un aktivizēt signālus šiem lietotājiem:"
 
 #: pimcommonakonadi/folderdialog/checkedcollectionwidget.cpp:74
 #, kde-format
@@ -1018,13 +1015,13 @@ msgstr "Meklēt:"
 #, kde-format
 msgctxt "In LDAP attribute"
 msgid "in"
-msgstr "vieta"
+msgstr "laukā"
 
 #: pimcommonakonadi/ldap/ldapsearchdialog.cpp:551
 #, kde-format
 msgctxt "@item:inlistbox Name of the contact"
 msgid "Name"
-msgstr "Nosaukums"
+msgstr "Vārds"
 
 #: pimcommonakonadi/ldap/ldapsearchdialog.cpp:552
 #, kde-format
@@ -1113,7 +1110,7 @@ msgstr "Pirms meklēšanas norādiet LDAP serveri."
 #, kde-format
 msgctxt "arguments are host name, datetime"
 msgid "Imported from LDAP directory %1 on %2"
-msgstr "%2 importēta LDAP mape „%1“"
+msgstr "Importēts no LDAP direktorijas „%1“ %2"
 
 #: pimcommonakonadi/ldap/ldapsearchdialog.cpp:937
 #, kde-format
