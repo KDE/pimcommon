@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: pimcommon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 06:59+0000\n"
-"PO-Revision-Date: 2026-12-20 12:41+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 24.12.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #: pimcommon-activities/configureactivitieswidget.cpp:54
 #, kde-format
@@ -367,9 +367,9 @@ msgid ""
 "a simple user name or the full email address of the user; the login for your "
 "own account on the server will tell you which one it is."
 msgstr ""
-"Lietotāja identifikators ir lietotāja pieteikšanās vārds IMAP serverī. Tas "
+"Lietotāja identifikators ir lietotāja pierakstīšanās vārds IMAP serverī. Tas "
 "var būt vienkāršs lietotājvārds vai lietotāja pilna e-pasta adrese — kurš no "
-"tiem, to parādīs jūsu konta pieteikšanās vārds serverī."
+"tiem, to parādīs jūsu konta pierakstīšanās vārds serverī."
 
 #: pimcommonakonadi/acl/aclentrydialog.cpp:96
 #, kde-format
@@ -1249,7 +1249,6 @@ msgstr "Neizdevās izveidot resursa instanci: %1"
 #~ msgstr "Kas jauns %2? %1"
 
 #, fuzzy
-#~| msgid "All Version"
 #~ msgid "All Versions"
 #~ msgstr "Visas versijas"
 
