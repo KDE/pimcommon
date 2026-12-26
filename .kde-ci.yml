@@ -9,6 +9,7 @@ Dependencies:
     'frameworks/purpose': '@latest-kf6'
     'pim/akonadi': '@same'
     'pim/akonadi-contacts': '@same'
+    'pim/akonadi-mime': '@same'
     'pim/kimap': '@same'
     'pim/libkdepim': '@same'
     'pim/kldap': '@same'

@@ -12,7 +12,6 @@
 #include "acl/aclutils_p.h"
 #include "acl/collectionaclpage.h"
 #include "acl/collectionaclwidget.h"
-#include "acl/imapaclattribute.h"
 #include "addressline/addresseelineutil.h"
 #include "addressline/addresslineedit/addresseelineedit.h"
 #include "addressline/addresslineedit/addresseelineedit_p.h"

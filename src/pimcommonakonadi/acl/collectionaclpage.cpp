@@ -9,8 +9,8 @@
 
 #include "aclmanager.h"
 #include "collectionaclwidget.h"
-#include "imapaclattribute.h"
 #include <Akonadi/Collection>
+#include <Akonadi/ImapAclAttribute>
 #include <KLocalizedString>
 #include <QHBoxLayout>
 
@@ -47,7 +47,7 @@ void CollectionAclPage::init()
 
 bool CollectionAclPage::canHandle(const Akonadi::Collection &collection) const
 {
-    return collection.hasAttribute<PimCommon::ImapAclAttribute>();
+    return collection.hasAttribute<Akonadi::ImapAclAttribute>();
 }
 
 void CollectionAclPage::load(const Akonadi::Collection &collection)
@@ -62,7 +62,7 @@ void CollectionAclPage::save(Akonadi::Collection &collection)
     // The collection dialog expects the changed collection to run
     // its own ItemModifyJob, so make him happy...
     const auto origCol = d->mCollectionAclWidget->aclManager()->collection();
-    collection.addAttribute(origCol.attribute<PimCommon::ImapAclAttribute>()->clone());
+    collection.addAttribute(origCol.attribute<Akonadi::ImapAclAttribute>()->clone());
 }
 
 #include "moc_collectionaclpage.cpp"

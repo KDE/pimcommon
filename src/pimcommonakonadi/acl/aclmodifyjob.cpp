@@ -13,7 +13,7 @@
 #include "util/pimutil.h"
 #include <KEmailAddress>
 
-#include "imapaclattribute.h"
+#include <Akonadi/ImapAclAttribute>
 
 #include <Akonadi/CollectionFetchJob>
 #include <Akonadi/CollectionFetchScope>
@@ -118,7 +118,7 @@ void AclModifyJob::slotModifyAcl()
     }
 }
 
-bool AclModifyJob::canAdministrate(const PimCommon::ImapAclAttribute *attribute, const Akonadi::Collection &collection) const
+bool AclModifyJob::canAdministrate(const Akonadi::ImapAclAttribute *attribute, const Akonadi::Collection &collection) const
 {
     if (!attribute || !collection.isValid()) {
         return false;
@@ -162,9 +162,9 @@ void AclModifyJob::setCurrentRight(const QMap<QByteArray, KIMAP::Acl::Rights> &c
 
 void AclModifyJob::changeAcl(const Akonadi::Collection &collection)
 {
-    if (collection.hasAttribute<PimCommon::ImapAclAttribute>()) {
+    if (collection.hasAttribute<Akonadi::ImapAclAttribute>()) {
         Akonadi::Collection mutableCollection = collection;
-        auto attribute = mutableCollection.attribute<PimCommon::ImapAclAttribute>();
+        auto attribute = mutableCollection.attribute<Akonadi::ImapAclAttribute>();
         if (canAdministrate(attribute, mutableCollection)) {
             attribute->setRights(mNewRight);
             auto modifyJob = new Akonadi::CollectionModifyJob(mutableCollection);
@@ -199,8 +199,8 @@ void AclModifyJob::slotFetchCollectionFinished(const Akonadi::Collection::List &
 {
     QStringList folderNames;
     for (const Akonadi::Collection &col : collectionList) {
-        if (col.hasAttribute<PimCommon::ImapAclAttribute>()) {
-            const auto attribute = col.attribute<PimCommon::ImapAclAttribute>();
+        if (col.hasAttribute<Akonadi::ImapAclAttribute>()) {
+            const auto attribute = col.attribute<Akonadi::ImapAclAttribute>();
             if (canAdministrate(attribute, col)) {
                 QString fullName;
                 bool parentFound;

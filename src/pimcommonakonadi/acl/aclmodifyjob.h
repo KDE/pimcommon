@@ -11,9 +11,12 @@
 #include <QMap>
 #include <QObject>
 class KJob;
-namespace PimCommon
+namespace Akonadi
 {
 class ImapAclAttribute;
+}
+namespace PimCommon
+{
 class AclModifyJob : public QObject
 {
     Q_OBJECT
@@ -37,7 +40,7 @@ private:
     void slotFetchCollectionFailed();
     void changeAcl(const Akonadi::Collection &collection);
     void checkNewCollection();
-    bool canAdministrate(const PimCommon::ImapAclAttribute *attribute, const Akonadi::Collection &collection) const;
+    bool canAdministrate(const Akonadi::ImapAclAttribute *attribute, const Akonadi::Collection &collection) const;
     void searchContact();
     void slotModifyAcl();
     void slotGroupSearchResult(KJob *job);

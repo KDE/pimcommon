@@ -10,10 +10,10 @@
 #include "aclentrydialog_p.h"
 #include "aclmodifyjob.h"
 #include "aclutils_p.h"
-#include "imapaclattribute.h"
 #include "imapresourcesettings.h"
 #include "pimcommonakonadi_debug.h"
 #include "util/pimutil.h"
+#include <Akonadi/ImapAclAttribute>
 
 #include <Akonadi/CollectionFetchJob>
 
@@ -299,7 +299,7 @@ public:
         mCollection = collection;
         mChanged = false;
 
-        const auto attribute = collection.attribute<PimCommon::ImapAclAttribute>();
+        const auto attribute = collection.attribute<Akonadi::ImapAclAttribute>();
         const QMap<QByteArray, KIMAP::Acl::Rights> rights = attribute->rights();
 
         QString resource = collection.resource();

@@ -37,7 +37,6 @@ target_sources(
         acl/aclmanager.cpp
         acl/aclutils.cpp
         acl/collectionaclpage.cpp
-        acl/imapaclattribute.cpp
         acl/collectionaclwidget.cpp
         acl/acllistview.cpp
         acl/aclmodifyjob.cpp
@@ -72,7 +71,6 @@ target_sources(
         acl/aclutils_p.h
         acl/acllistview.h
         acl/aclentrydialog_p.h
-        acl/imapaclattribute.h
         acl/aclmodifyjob.h
         acl/aclmanager.h
         acl/collectionaclwidget.h
@@ -151,6 +149,7 @@ target_link_libraries(
         KF6::KIOCore
         KPim6::AkonadiContactWidgets
         KPim6::AkonadiContactCore
+        KPim6::AkonadiMime
         KF6::I18n
         KF6::Codecs
         KF6::XmlGui
@@ -267,7 +266,6 @@ ecm_generate_headers(PimCommonAkonadi_Camelcaseldap_HEADERS
 ecm_generate_headers(PimCommonAkonadi_Camelcaseacl_HEADERS
     HEADER_NAMES
     CollectionAclPage
-    ImapAclAttribute
     REQUIRED_HEADERS PimCommonAkonadi_acl_HEADERS
     PREFIX PimCommonAkonadi
     RELATIVE acl
