@@ -45,7 +45,7 @@ public:
     void setActivitiesSettings(const ActivitiesBaseManager::ActivitySettings &activitySettings);
 
 private:
-    QListView *const mListView;
     QCheckBox *const mEnableActivitiesSupport;
+    QListView *const mListView;
 };
 }

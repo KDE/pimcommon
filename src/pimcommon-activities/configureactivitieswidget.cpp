@@ -59,8 +59,8 @@ public:
 
 ConfigureActivitiesWidget::ConfigureActivitiesWidget(QWidget *parent)
     : QWidget{parent}
-    , mListView(new QListView(this))
     , mEnableActivitiesSupport(new QCheckBox(i18nc("@option:check", "Limit to the selected activities:"), this))
+    , mListView(new QListView(this))
 {
     auto mainLayout = new QVBoxLayout(this);
     mainLayout->setObjectName("mainLayout"_L1);
