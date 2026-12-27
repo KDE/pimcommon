@@ -11,6 +11,7 @@
 #include <QItemDelegate>
 #include <QLabel>
 #include <QListView>
+#include <QPainter>
 #include <QVBoxLayout>
 
 using namespace Qt::Literals::StringLiterals;
@@ -30,6 +31,12 @@ public:
     {
         auto wholeRect = option.rect;
 
+        // The checkbox shows the selection, the highlight shows the current row
+        const bool isCurrentRow = option.state & QStyle::State_HasFocus;
+        if (isCurrentRow) {
+            painter->fillRect(wholeRect, option.palette.highlight());
+        }
+
         // Drawing the checkbox
         auto checkRect = wholeRect;
         checkRect.setWidth(checkRect.height());
@@ -38,7 +45,9 @@ public:
         // Drawing the text
         auto textRect = wholeRect;
         textRect.setLeft(textRect.left() + 8 + textRect.height());
-        drawDisplay(painter, option, textRect, index.data(Qt::DisplayRole).toString());
+        QStyleOptionViewItem textOption = option;
+        textOption.state.setFlag(QStyle::State_Selected, isCurrentRow);
+        drawDisplay(painter, textOption, textRect, index.data(Qt::DisplayRole).toString());
     }
 
     [[nodiscard]] QSize sizeHint([[maybe_unused]] const QStyleOptionViewItem &option, [[maybe_unused]] const QModelIndex &index) const override
