@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 06:59+0000\n"
+"POT-Creation-Date: 2026-12-27 08:03+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -17,13 +17,13 @@ msgstr ""
 "X-Crowdin-File: /kf6-trunk/messages/pimcommon/libpimcommon6.pot\n"
 "X-Crowdin-File-ID: 49108\n"
 
-#: pimcommon-activities/configureactivitieswidget.cpp:54
+#: pimcommon-activities/configureactivitieswidget.cpp:62
 #, kde-format
 msgctxt "@option:check"
 msgid "Limit to the selected activities:"
 msgstr "限制为选定的活动："
 
-#: pimcommon-activities/configureactivitieswidget.cpp:60
+#: pimcommon-activities/configureactivitieswidget.cpp:69
 #, kde-format
 msgctxt "@label:textbox"
 msgid ""

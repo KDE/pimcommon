@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libpimcommon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 06:59+0000\n"
+"POT-Creation-Date: 2026-12-27 08:03+0000\n"
 "PO-Revision-Date: 2012-11-29 14:59-0500\n"
 "Last-Translator: Kevin Scannell <kscanne@gmail.com>\n"
 "Language-Team: Irish <gaeilge-gnulinux@lists.sourceforge.net>\n"
@@ -17,13 +17,13 @@ msgstr ""
 "Plural-Forms: nplurals=5; plural=n==1 ? 0 : n==2 ? 1 : n<7 ? 2 : n < 11 ? "
 "3 : 4\n"
 
-#: pimcommon-activities/configureactivitieswidget.cpp:54
+#: pimcommon-activities/configureactivitieswidget.cpp:62
 #, kde-format
 msgctxt "@option:check"
 msgid "Limit to the selected activities:"
 msgstr ""
 
-#: pimcommon-activities/configureactivitieswidget.cpp:60
+#: pimcommon-activities/configureactivitieswidget.cpp:69
 #, kde-format
 msgctxt "@label:textbox"
 msgid ""

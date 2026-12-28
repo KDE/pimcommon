@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libpimcommon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 06:59+0000\n"
+"POT-Creation-Date: 2026-12-27 08:03+0000\n"
 "PO-Revision-Date: 2026-09-23 06:56+0900\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -18,13 +18,13 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 3.9\n"
 
-#: pimcommon-activities/configureactivitieswidget.cpp:54
+#: pimcommon-activities/configureactivitieswidget.cpp:62
 #, kde-format
 msgctxt "@option:check"
 msgid "Limit to the selected activities:"
 msgstr "تاللانغان پائالىيەت بىلەن چەكلەيدۇ:"
 
-#: pimcommon-activities/configureactivitieswidget.cpp:60
+#: pimcommon-activities/configureactivitieswidget.cpp:69
 #, kde-format
 msgctxt "@label:textbox"
 msgid ""

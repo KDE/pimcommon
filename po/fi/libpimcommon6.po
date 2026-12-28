@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: libpimcommon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 06:59+0000\n"
+"POT-Creation-Date: 2026-12-27 08:03+0000\n"
 "PO-Revision-Date: 2026-01-05 17:42+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -19,13 +19,13 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Lokalize 25.04.0\n"
 
-#: pimcommon-activities/configureactivitieswidget.cpp:54
+#: pimcommon-activities/configureactivitieswidget.cpp:62
 #, kde-format
 msgctxt "@option:check"
 msgid "Limit to the selected activities:"
 msgstr "Rajaa valittuihin aktiviteetteihin:"
 
-#: pimcommon-activities/configureactivitieswidget.cpp:60
+#: pimcommon-activities/configureactivitieswidget.cpp:69
 #, kde-format
 msgctxt "@label:textbox"
 msgid ""
