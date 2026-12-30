@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: kdepim-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-27 08:03+0000\n"
-"PO-Revision-Date: 2026-11-23 17:59+0300\n"
+"PO-Revision-Date: 2026-12-30 00:45+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: pimcommon-activities/configureactivitieswidget.cpp:62
 #, kde-format
@@ -468,7 +468,7 @@ msgstr "Okuma"
 #: pimcommonakonadi/acl/aclutils.cpp:23
 msgctxt "Permissions"
 msgid "Append"
-msgstr "İliştirme"
+msgstr "Sonuna Ekleme"
 
 #: pimcommonakonadi/acl/aclutils.cpp:27
 msgctxt "Permissions"
@@ -1125,27 +1125,27 @@ msgstr "Adres Defteri LDAP Ayarlarını Yapılandır"
 #: pimcommonakonadi/util/createresource.cpp:64
 #, kde-format
 msgid "Resource type '%1' is not available."
-msgstr "Özaynak türü “%1” kullanılabilir değil."
+msgstr "Kaynak türü “%1” kullanılabilir değil."
 
 #: pimcommonakonadi/util/createresource.cpp:75
 #, kde-format
 msgid "Resource '%1' is already set up."
-msgstr "Özaynak türü “%1” hâlihazırda ayarlı."
+msgstr "Kaynak türü “%1” hâlihazırda ayarlı."
 
 #: pimcommonakonadi/util/createresource.cpp:81
 #, kde-format
 msgid "Creating resource instance for '%1'..."
-msgstr "“%1” için özkaynak örneği oluşturuluyor…"
+msgstr "“%1” için kaynak örneği oluşturuluyor…"
 
 #: pimcommonakonadi/util/createresource.cpp:87
 #, kde-format
 msgid "Configuring resource instance..."
-msgstr "Özkaynak örneği yapılandırılıyor…"
+msgstr "Kaynak örneği yapılandırılıyor…"
 
 #: pimcommonakonadi/util/createresource.cpp:90
 #, kde-format
 msgid "Unable to configure resource instance."
-msgstr "Özkaynak örneği yapılandırılamadı."
+msgstr "Kaynak örneği yapılandırılamadı."
 
 #: pimcommonakonadi/util/createresource.cpp:106
 #, kde-format
@@ -1165,12 +1165,12 @@ msgstr "Ayarlar kaydedilemedi: %1"
 #: pimcommonakonadi/util/createresource.cpp:126
 #, kde-format
 msgid "Resource setup completed."
-msgstr "Özkaynak kurulumu tamamlandı."
+msgstr "Kaynak kurulumu tamamlandı."
 
 #: pimcommonakonadi/util/createresource.cpp:130
 #, kde-format
 msgid "Failed to create resource instance: %1"
-msgstr "Özkaynak örneği oluşturulamadı: %1"
+msgstr "Kaynak örneği oluşturulamadı: %1"
 
 #~ msgctxt "@action:inmenu Share On..."
 #~ msgid "%1"
