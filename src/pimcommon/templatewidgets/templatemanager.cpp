@@ -25,7 +25,7 @@ namespace
 {
     TemplateInfo info;
     const QString themeInfoFile = themePath + QLatin1Char('/') + defaultDesktopFileName;
-    KConfig config(themeInfoFile);
+    KConfig config(themeInfoFile, KConfig::SimpleConfig);
     KConfigGroup group(&config, QStringLiteral("Desktop Entry"));
 
     info.name = group.readEntry("Name", QString());
