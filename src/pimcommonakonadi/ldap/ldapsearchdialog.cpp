@@ -759,20 +759,11 @@ void LdapSearchDialog::LdapSearchDialogPrivate::saveSettings()
 
     KConfigGroup groupHeader(config, QStringLiteral("Headers"));
     groupHeader.writeEntry("HeaderState", mResultView->horizontalHeader()->saveState());
-#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
-    groupHeader.syncNow();
-#else
-    groupHeader.sync();
-#endif
 
     KConfigGroup size(config, QStringLiteral("Size"));
     size.writeEntry("Size", q->size());
-#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
-    size.syncNow();
-#else
-    size.sync();
-#endif
 
+    // All groups share the same config, which is synced as a whole
 #if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
     group.syncNow();
 #else
