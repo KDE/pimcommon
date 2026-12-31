@@ -11,7 +11,7 @@
 #include <KLocalizedString>
 #include <QEvent>
 #include <QPainter>
-#include <QRegularExpression>
+#include <QSet>
 using namespace PimCommon;
 
 BlackListAkonadiSearchEmailList::BlackListAkonadiSearchEmailList(QWidget *parent)
@@ -60,9 +60,11 @@ int BlackListAkonadiSearchEmailList::setEmailFound(const QStringList &list)
 {
     mFirstResult = true;
     clear();
-    QStringList emailsAdded;
-    QStringList emailsLower;
-    QStringList onlyEmails;
+    // Sort only once, when all items are added
+    setSortingEnabled(false);
+    const QSet<QString> emailBlackList(mEmailBlackList.cbegin(), mEmailBlackList.cend());
+    QSet<QString> emailsLower;
+    QSet<QString> onlyEmails;
     for (const QString &mail : list) {
         bool excludeEmail = false;
         QString email;
@@ -79,33 +81,30 @@ int BlackListAkonadiSearchEmailList::setEmailFound(const QStringList &list)
             }
         }
         if (!excludeEmail) {
-            // Make it static
-            for (const QString &excludeEmailRegularExpression : std::as_const(mExcludeEmailsRegularExpressions)) {
-                if (!excludeEmailRegularExpression.isEmpty()) {
-                    if (email.contains(QRegularExpression(excludeEmailRegularExpression))) {
-                        excludeEmail = true;
-                        continue;
-                    }
+            for (const QRegularExpression &excludeEmailRegularExpression : std::as_const(mExcludeEmailsRegularExpressions)) {
+                if (email.contains(excludeEmailRegularExpression)) {
+                    excludeEmail = true;
+                    break;
                 }
             }
         }
         if (excludeEmail) {
             continue;
         }
-        if (!emailsAdded.contains(mail) && !emailsLower.contains(mailToLower) && !onlyEmails.contains(emailToLower)) {
+        if (!emailsLower.contains(mailToLower) && !onlyEmails.contains(emailToLower)) {
             auto item = new BlackListAkonadiSearchEmailListItem(this);
-            if (mEmailBlackList.contains(mail)) {
+            if (emailBlackList.contains(mail)) {
                 item->setCheckState(Qt::Checked);
                 item->setInitializeStatus(true);
             } else {
                 item->setCheckState(Qt::Unchecked);
             }
             item->setText(mail);
-            emailsAdded << mail;
             emailsLower << mailToLower;
             onlyEmails << emailToLower;
         }
     }
+    setSortingEnabled(true);
     return count();
 }
 
@@ -119,7 +118,16 @@ void BlackListAkonadiSearchEmailList::generalPaletteChanged()
 
 void BlackListAkonadiSearchEmailList::setExcludeEmailsRegularExpressions(const QStringList &newExcludeEmailsRegularExpressions)
 {
-    mExcludeEmailsRegularExpressions = newExcludeEmailsRegularExpressions;
+    mExcludeEmailsRegularExpressions.clear();
+    for (const QString &str : newExcludeEmailsRegularExpressions) {
+        if (str.isEmpty()) {
+            continue;
+        }
+        const QRegularExpression exp(str);
+        if (exp.isValid()) {
+            mExcludeEmailsRegularExpressions.append(exp);
+        }
+    }
 }
 
 void BlackListAkonadiSearchEmailList::paintEvent(QPaintEvent *event)

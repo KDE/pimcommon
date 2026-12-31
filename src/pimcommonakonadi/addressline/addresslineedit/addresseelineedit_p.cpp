@@ -249,50 +249,41 @@ const QStringList PimCommon::AddresseeLineEditPrivate::adjustedCompletionItems(b
     //
     // The algo for non-weighted mode is different.
 
-    int lastSourceIndex = -1;
+    const AddresseeLineEditManager *manager = AddresseeLineEditManager::self();
+    const KCompletion::CompOrder order = manager->completion()->order();
 
-    // Maps indices of the items list, which are section headers/source items,
-    // to a QStringList which are the items of that section/source.
+    // Maps completion source indices to the items of that source.
     QMap<int, QStringList> sections;
     QStringList sortedItems;
-    for (QStringList::Iterator it = items.begin(); it != items.end(); ++it) {
-        AddresseeLineEditManager::CompletionItemsMap::const_iterator cit = AddresseeLineEditManager::self()->completionItemMap.constFind(*it);
-        if (cit == AddresseeLineEditManager::self()->completionItemMap.constEnd()) {
+    for (QString &item : items) {
+        const auto cit = manager->completionItemMap.constFind(item);
+        if (cit == manager->completionItemMap.constEnd()) {
             continue;
         }
 
         const int index = (*cit).second;
 
-        if (AddresseeLineEditManager::self()->completion()->order() == KCompletion::Weighted) {
-            if (lastSourceIndex == -1 || lastSourceIndex != index) {
-                const QString sourceLabel(AddresseeLineEditManager::self()->completionSources.at(index));
-                if (sections.find(index) == sections.end()) {
-                    it = items.insert(it, sourceLabel);
-                    ++it; // skip new item
-                }
-                lastSourceIndex = index;
-            }
-
-            (*it).prepend(s_completionItemIndentString);
+        if (order == KCompletion::Weighted) {
+            item.prepend(s_completionItemIndentString);
             // remove preferred email sort <blank> added in  addContact()
-            (*it).replace(QLatin1StringView("  <"), QStringLiteral(" <"));
+            item.replace(QLatin1StringView("  <"), QStringLiteral(" <"));
         }
-        sections[index].append(*it);
+        sections[index].append(item);
 
-        if (AddresseeLineEditManager::self()->completion()->order() == KCompletion::Sorted) {
-            sortedItems.append(*it);
+        if (order == KCompletion::Sorted) {
+            sortedItems.append(item);
         }
     }
 
-    if (AddresseeLineEditManager::self()->completion()->order() == KCompletion::Weighted) {
+    if (order == KCompletion::Weighted) {
         // Sort the sections
         QList<SourceWithWeight> sourcesAndWeights;
-        const int numberOfCompletionSources(AddresseeLineEditManager::self()->completionSources.count());
+        const int numberOfCompletionSources(manager->completionSources.count());
         sourcesAndWeights.reserve(numberOfCompletionSources);
         for (int i = 0; i < numberOfCompletionSources; ++i) {
             SourceWithWeight sww;
-            sww.sourceName = AddresseeLineEditManager::self()->completionSources.at(i);
-            sww.weight = AddresseeLineEditManager::self()->completionSourceWeights[sww.sourceName];
+            sww.sourceName = manager->completionSources.at(i);
+            sww.weight = manager->completionSourceWeights.value(sww.sourceName);
             sww.index = i;
             sourcesAndWeights.append(sww);
         }
@@ -302,7 +293,7 @@ const QStringList PimCommon::AddresseeLineEditPrivate::adjustedCompletionItems(b
         const int numberOfSources(sourcesAndWeights.size());
         for (int i = 0; i < numberOfSources; ++i) {
             const SourceWithWeight &source = sourcesAndWeights.at(i);
-            const QStringList sectionItems = sections[source.index];
+            const QStringList sectionItems = sections.value(source.index);
             if (!sectionItems.isEmpty()) {
                 sortedItems.append(source.sourceName);
                 sortedItems += sectionItems;

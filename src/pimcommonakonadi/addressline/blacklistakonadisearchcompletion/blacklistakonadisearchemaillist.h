@@ -11,6 +11,7 @@
 #include <QColor>
 #include <QHash>
 #include <QListWidget>
+#include <QRegularExpression>
 
 namespace PimCommon
 {
@@ -50,7 +51,7 @@ protected:
 
 private:
     PIMCOMMONAKONADI_NO_EXPORT void generalPaletteChanged();
-    QStringList mExcludeEmailsRegularExpressions;
+    QList<QRegularExpression> mExcludeEmailsRegularExpressions;
     QStringList mEmailBlackList;
     QStringList mExcludeDomains;
     QColor mTextColor;

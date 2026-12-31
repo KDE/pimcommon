@@ -92,7 +92,12 @@ AkonadiSearchCompletionEmail::AkonadiSearchCompletionEmailInfo AkonadiSearchComp
 
 void AkonadiSearchCompletionEmail::setBalooCompletionEmailInfo(const AkonadiSearchCompletionEmailInfo &newBalooCompletionEmailInfo)
 {
+    const bool sameRegularExpressions =
+        mAkonadiSearchCompletionEmailInfo.mExcludeEmailsRegularExpressions == newBalooCompletionEmailInfo.mExcludeEmailsRegularExpressions;
     mAkonadiSearchCompletionEmailInfo = newBalooCompletionEmailInfo;
+    if (sameRegularExpressions) {
+        return;
+    }
     mExcludeEmailsRegularExpressions.clear();
     for (const auto &str : std::as_const(mAkonadiSearchCompletionEmailInfo.mExcludeEmailsRegularExpressions)) {
         const QRegularExpression exp(str);

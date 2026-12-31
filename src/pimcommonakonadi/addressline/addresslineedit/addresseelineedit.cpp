@@ -501,18 +501,24 @@ void AddresseeLineEdit::addContact(const QStringList &emails, const KContacts::A
         append.replace(QLatin1Char(')'), QStringLiteral("]"));
         appendix = QStringLiteral(" (%1)").arg(append);
     }
+
+    // Prepare "givenName" + ' ' + "familyName"
+    QString fullName = givenName;
+    if (!familyName.isEmpty()) {
+        if (!fullName.isEmpty()) {
+            fullName += QLatin1Char(' ');
+        }
+        fullName += familyName;
+    }
+
+    QStringList keyWords;
+    if (!nickName.isEmpty()) {
+        keyWords.append(nickName);
+    }
+
     for (const QString &email : emails) {
         // TODO: highlight preferredEmail
         const QString fullEmail = addr.fullEmail(email);
-
-        // Prepare "givenName" + ' ' + "familyName"
-        QString fullName = givenName;
-        if (!familyName.isEmpty()) {
-            if (!fullName.isEmpty()) {
-                fullName += QLatin1Char(' ');
-            }
-            fullName += familyName;
-        }
 
         // Finally, we can add the completion items
         if (!fullName.isEmpty()) {
@@ -522,11 +528,6 @@ void AddresseeLineEdit::addContact(const QStringList &emails, const KContacts::A
                 // Let's offer both, the fullEmail with 3 parts, looks a tad formal.
                 d->addCompletionItem(address + appendix, weight + isPrefEmail, source);
             }
-        }
-
-        QStringList keyWords;
-        if (!nickName.isEmpty()) {
-            keyWords.append(nickName);
         }
 
         d->addCompletionItem(fullEmail + appendix, weight + isPrefEmail, source, &keyWords);
