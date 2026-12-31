@@ -75,7 +75,7 @@ void ConfigureImmutableWidgetUtils::loadWidget(PimCommon::SimpleStringListEditor
 
 void ConfigureImmutableWidgetUtils::loadWidget(QGroupBox *box, QButtonGroup *group, const KCoreConfigSkeleton::ItemEnum *e)
 {
-    if (group->button(e->value())) {
+    if (!group->button(e->value())) {
         return;
     }
     checkLockDown(box, e);
