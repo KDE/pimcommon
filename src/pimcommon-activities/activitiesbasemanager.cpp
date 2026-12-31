@@ -91,9 +91,7 @@ void ActivitiesBaseManager::ActivitySettings::changeActivities(bool added, const
             activities.append(currentActivity);
         }
     } else {
-        if (activities.contains(currentActivity)) {
-            activities.removeAll(currentActivity);
-        }
+        activities.removeAll(currentActivity);
     }
     enabled = true;
 }
