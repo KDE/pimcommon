@@ -13,7 +13,7 @@
 #include <Akonadi/ServerManager>
 
 #include <QDBusConnection>
-#include <QDBusInterface>
+#include <QDBusMessage>
 #include <QDBusPendingCall>
 #include <QDBusPendingReply>
 
@@ -46,16 +46,12 @@ void ImapResourceCapabilitiesManager::searchCapabilities(const QString &identifi
     // By default makes it as true.
     mImapResource.insert(identifier, true);
     const QString service = Akonadi::ServerManager::agentServiceName(Akonadi::ServerManager::Resource, identifier);
-    QDBusInterface iface(service, QStringLiteral("/"), QStringLiteral("org.kde.Akonadi.ImapResource"), QDBusConnection::sessionBus(), this);
-
-    if (iface.isValid()) {
-        QDBusPendingCall call = iface.asyncCall(QStringLiteral("serverCapabilities"));
-        auto watcher = new QDBusPendingCallWatcher(call, this);
-        watcher->setProperty("identifier", identifier);
-        connect(watcher, &QDBusPendingCallWatcher::finished, this, &ImapResourceCapabilitiesManager::slotCapabilities);
-    } else {
-        qCDebug(PIMCOMMONAKONADI_LOG) << "interface not valid";
-    }
+    // QDBusInterface would block on introspecting the resource
+    const QDBusMessage message =
+        QDBusMessage::createMethodCall(service, QStringLiteral("/"), QStringLiteral("org.kde.Akonadi.ImapResource"), QStringLiteral("serverCapabilities"));
+    auto watcher = new QDBusPendingCallWatcher(QDBusConnection::sessionBus().asyncCall(message), this);
+    watcher->setProperty("identifier", identifier);
+    connect(watcher, &QDBusPendingCallWatcher::finished, this, &ImapResourceCapabilitiesManager::slotCapabilities);
 }
 
 void ImapResourceCapabilitiesManager::slotCapabilities(QDBusPendingCallWatcher *watcher)
@@ -66,6 +62,8 @@ void ImapResourceCapabilitiesManager::slotCapabilities(QDBusPendingCallWatcher *
             const QStringList capabilities = reply.value();
             mImapResource.insert(watcher->property("identifier").toString(), capabilities.contains("ANNOTATEMORE"_L1));
         }
+    } else {
+        qCDebug(PIMCOMMONAKONADI_LOG) << "Unable to get server capabilities:" << reply.error().message();
     }
     watcher->deleteLater();
     watcher = nullptr;
