@@ -13,14 +13,24 @@ ActivitiesBaseManager::ActivitiesBaseManager(QObject *parent)
     : QObject{parent}
     , mActivitiesConsumer(new KActivities::Consumer(this))
 {
-    connect(mActivitiesConsumer, &KActivities::Consumer::currentActivityChanged, this, [this](const QString &activityId) {
+    const auto emitActivitiesChanged = [this]() {
+        if (mEnabled) {
+            Q_EMIT activitiesChanged();
+        }
+    };
+    connect(mActivitiesConsumer, &KActivities::Consumer::currentActivityChanged, this, [emitActivitiesChanged](const QString &activityId) {
         qCDebug(PIMCOMMONACTIVITIES_LOG) << " switch to activity " << activityId;
-        Q_EMIT activitiesChanged();
+        emitActivitiesChanged();
     });
-    connect(mActivitiesConsumer, &KActivities::Consumer::activityRemoved, this, [this](const QString &activityId) {
+    connect(mActivitiesConsumer, &KActivities::Consumer::activityRemoved, this, [emitActivitiesChanged](const QString &activityId) {
         qCDebug(PIMCOMMONACTIVITIES_LOG) << " Activity removed " << activityId;
-        Q_EMIT activitiesChanged();
+        emitActivitiesChanged();
     });
+
+    connect(mActivitiesConsumer, &KActivities::Consumer::serviceStatusChanged, this, [emitActivitiesChanged]() {
+        emitActivitiesChanged();
+    });
+
     connect(mActivitiesConsumer, &KActivities::Consumer::serviceStatusChanged, this, &ActivitiesBaseManager::activitiesChanged);
     if (mActivitiesConsumer->serviceStatus() != KActivities::Consumer::ServiceStatus::Running) {
         qCWarning(PIMCOMMONACTIVITIES_LOG) << "Plasma activities is not running: " << mActivitiesConsumer->serviceStatus();
