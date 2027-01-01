@@ -9,5 +9,8 @@ macro(add_pimcommon_shareserviceurl_unittest _source)
         Qt::Widgets
         KPim6::PimCommon
     )
+    if(ENABLE_PCH)
+        target_precompile_headers(${_name} REUSE_FROM pimcommontestspch)
+    endif()
 endmacro()
 add_pimcommon_shareserviceurl_unittest(shareserviceurlmanagertest.cpp)

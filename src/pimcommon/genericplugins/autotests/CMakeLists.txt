@@ -17,3 +17,9 @@ ecm_add_test(pluginutiltest.cpp pluginutiltest.h
     NAME_PREFIX "pimcommon-genericplugins-"
     LINK_LIBRARIES Qt::Test KPim6::PimCommon
 )
+
+if(ENABLE_PCH)
+    target_precompile_headers(genericpluginmanagertest REUSE_FROM pimcommontestspch)
+    target_precompile_headers(actiontypetest REUSE_FROM pimcommontestspch)
+    target_precompile_headers(pluginutiltest REUSE_FROM pimcommontestspch)
+endif()

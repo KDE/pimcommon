@@ -7,6 +7,9 @@ macro(add_libkdepim_blacklistbaloocompletion_unittest _source)
         NAME_PREFIX "pimcommon-addessline-blaclistbaloocompletion-"
         LINK_LIBRARIES Qt::Test KPim6::PimCommonAkonadi KF6::Completion KF6::I18n KF6::ConfigCore KF6::Codecs
     )
+    if(ENABLE_PCH)
+        target_precompile_headers(${_name} REUSE_FROM pimcommonakonaditestspch)
+    endif()
 endmacro()
 
 add_libkdepim_blacklistbaloocompletion_unittest(blacklistbalooemailcompletionwidgettest.cpp)

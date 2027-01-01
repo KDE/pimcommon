@@ -9,6 +9,9 @@ macro(add_pimcommon_widget_unittest _source)
         Qt::Widgets
         KPim6::PimCommon
     )
+    if(ENABLE_PCH)
+        target_precompile_headers(${_name} REUSE_FROM pimcommontestspch)
+    endif()
 endmacro()
 add_pimcommon_widget_unittest(kactionmenuchangecasetest.cpp)
 add_pimcommon_widget_unittest(lineeditwithcompleterngtest.cpp)

@@ -7,6 +7,9 @@ macro(add_pimcommon_collectionpage_test _source)
         NAME_PREFIX "pimcommon-collectionpage-"
         LINK_LIBRARIES Qt::Test Qt::Gui KPim6::AkonadiCore KPim6::PimCommonAkonadi
     )
+    if(ENABLE_PCH)
+        target_precompile_headers(${_name} REUSE_FROM pimcommonakonaditestspch)
+    endif()
 endmacro()
 
 add_pimcommon_collectionpage_test(incidencesforwidgettest.cpp)

@@ -15,6 +15,9 @@ macro(add_pimcommonakonadi_addressline_unittest _source)
         KF6::Completion
         KF6::I18n
     )
+    if(ENABLE_PCH)
+        target_precompile_headers(${_name} REUSE_FROM pimcommonakonaditestspch)
+    endif()
 endmacro()
 
 add_pimcommonakonadi_addressline_unittest(recentaddresswidgettest.cpp)
