@@ -10,7 +10,8 @@
 #include "pimcommon_export.h"
 #include <QUrl>
 
-class OrgKdeAkonadiImapSettingsInterface;
+// Generated class: qdbusxml2cpp has no export option
+class PIMCOMMON_EXPORT OrgKdeAkonadiImapSettingsInterface;
 class QWidget;
 
 #define IMAP_RESOURCE_IDENTIFIER QStringLiteral("akonadi_imap_resource")

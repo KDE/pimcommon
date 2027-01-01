@@ -16,6 +16,13 @@ ecm_setup_version(PROJECT VARIABLE_PREFIX PIMCOMMON
 
 macro(add_resource_iface _kcfgFile _ifaceName _className)
     kcfg_generate_dbus_interface(${CMAKE_CURRENT_SOURCE_DIR}/${_kcfgFile} ${_ifaceName})
+    # pimutil.h declares the generated class with PIMCOMMON_EXPORT
+    set_source_files_properties(
+        ${CMAKE_CURRENT_BINARY_DIR}/${_ifaceName}.xml
+        PROPERTIES
+            INCLUDE
+                pimcommon/pimutil.h
+    )
     qt_add_dbus_interface(libpimcommon_SRCS
         ${CMAKE_CURRENT_BINARY_DIR}/${_ifaceName}.xml ${_className}
     )
