@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-27 08:03+0000\n"
+"POT-Creation-Date: 2026-12-31 12:55+0000\n"
 "PO-Revision-Date: 2025-12-23 18:43+0300\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -519,41 +519,41 @@ msgstr "<qt>Не удалось получить доступ к <b>%1</b>.</qt>
 msgid "Select email from contact"
 msgstr "Выберите адрес эл. почты контакта"
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:567
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:568
 #, kde-format
 msgctxt "@action"
 msgid "Show Organization Unit for LDAP results"
 msgstr "Показывать подразделение для адресов из LDAP"
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:575
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:576
 #, kde-format
 msgid "Configure Completion..."
 msgstr "Настроить автодополнение…"
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:579
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:580
 #, kde-format
 msgid "Automatically expand groups"
 msgstr "Автоматически разворачивать группы"
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:585
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:586
 #, kde-format
 msgid "Expand Groups..."
 msgstr "Развернуть группы…"
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:619
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:620
 #: pimcommonakonadi/addressline/completionorder/completionorderwidget.cpp:316
 #, kde-format
 msgid "Recent Addresses"
 msgstr "Последние адреса"
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:702
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:703
 #, kde-format
 msgid "Add to Blacklist"
 msgstr "Добавить в список заблокированных"
 
 #: pimcommonakonadi/addressline/addresslineedit/addresseelineedit_p.cpp:115
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit_p.cpp:744
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit_p.cpp:745
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit_p.cpp:735
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit_p.cpp:736
 #, kde-format
 msgctxt "@title:group"
 msgid "Contacts found in your data"
@@ -630,7 +630,7 @@ msgstr[1] "Найдены %1 адреса."
 msgstr[2] "Найдены %1 адресов."
 msgstr[3] "Найден %1 адрес."
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemaillist.cpp:139
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemaillist.cpp:147
 #, kde-format
 msgid "No result found"
 msgstr "Ничего не найдено"
@@ -1123,18 +1123,18 @@ msgstr "Настроить серверы LDAP…"
 msgid "Copy"
 msgstr "Копировать"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:811
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:802
 #, kde-format
 msgid "You must select an LDAP server before searching."
 msgstr "Для поиска необходимо выбрать сервер LDAP."
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:918
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:909
 #, kde-format
 msgctxt "arguments are host name, datetime"
 msgid "Imported from LDAP directory %1 on %2"
 msgstr "Импортировано из каталога LDAP %1 в %2"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:937
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:928
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure the Address Book LDAP Settings"

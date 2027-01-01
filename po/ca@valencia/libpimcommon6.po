@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: pimcommon\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-27 08:03+0000\n"
+"POT-Creation-Date: 2026-12-31 12:55+0000\n"
 "PO-Revision-Date: 2025-12-18 10:09+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -509,41 +509,41 @@ msgstr "<qt>No s'ha pogut accedir a <b>%1</b>.</qt>"
 msgid "Select email from contact"
 msgstr "Tria l'adreça de correu del contacte"
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:567
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:568
 #, kde-format
 msgctxt "@action"
 msgid "Show Organization Unit for LDAP results"
 msgstr "Mostra la unitat organitzativa per als resultats de LDAP"
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:575
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:576
 #, kde-format
 msgid "Configure Completion..."
 msgstr "Configura la compleció…"
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:579
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:580
 #, kde-format
 msgid "Automatically expand groups"
 msgstr "Expandix automàticament els grups"
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:585
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:586
 #, kde-format
 msgid "Expand Groups..."
 msgstr "Expandix els grups…"
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:619
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:620
 #: pimcommonakonadi/addressline/completionorder/completionorderwidget.cpp:316
 #, kde-format
 msgid "Recent Addresses"
 msgstr "Adreces recents"
 
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:702
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit.cpp:703
 #, kde-format
 msgid "Add to Blacklist"
 msgstr "Afig a la llista negra"
 
 #: pimcommonakonadi/addressline/addresslineedit/addresseelineedit_p.cpp:115
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit_p.cpp:744
-#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit_p.cpp:745
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit_p.cpp:735
+#: pimcommonakonadi/addressline/addresslineedit/addresseelineedit_p.cpp:736
 #, kde-format
 msgctxt "@title:group"
 msgid "Contacts found in your data"
@@ -618,7 +618,7 @@ msgid_plural "%1 emails found"
 msgstr[0] "S'ha trobat 1 correu electrònic"
 msgstr[1] "S'han trobat %1 correus electrònics"
 
-#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemaillist.cpp:139
+#: pimcommonakonadi/addressline/blacklistakonadisearchcompletion/blacklistakonadisearchemaillist.cpp:147
 #, kde-format
 msgid "No result found"
 msgstr "No s'ha trobat cap resultat"
@@ -1102,18 +1102,18 @@ msgstr "Configura els servidors LDAP…"
 msgid "Copy"
 msgstr "Copia"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:811
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:802
 #, kde-format
 msgid "You must select an LDAP server before searching."
 msgstr "Heu de seleccionar un servidor LDAP abans de la busca."
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:918
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:909
 #, kde-format
 msgctxt "arguments are host name, datetime"
 msgid "Imported from LDAP directory %1 on %2"
 msgstr "S'ha importat des del directori LDAP %1 %2"
 
-#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:937
+#: pimcommonakonadi/ldap/ldapsearchdialog.cpp:928
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure the Address Book LDAP Settings"
